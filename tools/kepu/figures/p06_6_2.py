@@ -3,7 +3,7 @@
 from pathlib import Path
 
 import numpy as np
-from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
+from matplotlib.patches import FancyArrowPatch, FancyBboxPatch, Rectangle
 
 from common import ACCENT, OKABE_ITO, PRIMARY, SECONDARY, save_svg, setup_matplotlib
 
@@ -180,5 +180,245 @@ def _training(output_dir: Path | None) -> Path:
     return save_svg(fig, "6.2", "6-2-training", output_dir)
 
 
+def _dimm_frame(ax, notch_x, notch_text, height, title):
+    """PCB、288-pin 金手指与防插错缺口。"""
+    ax.add_patch(
+        Rectangle(
+            (0.4, 1.5),
+            13.2,
+            height,
+            facecolor=OKABE_ITO["grey"],
+            alpha=0.09,
+            edgecolor="#444444",
+            lw=1.4,
+        )
+    )
+    x = 0.55
+    while x < 13.45:
+        if abs(x + 0.065 - notch_x) < 0.24:
+            x += 0.21
+            continue
+        ax.add_patch(
+            Rectangle(
+                (x, 0.95),
+                0.13,
+                0.55,
+                facecolor="#D4AF37",
+                edgecolor="#8a6d1d",
+                lw=0.35,
+            )
+        )
+        x += 0.21
+    ax.annotate(
+        notch_text,
+        xy=(notch_x, 0.95),
+        xytext=(notch_x, 0.58),
+        ha="center",
+        va="top",
+        fontsize=7.8,
+        color=OKABE_ITO["grey"],
+        arrowprops=dict(arrowstyle="->", color=OKABE_ITO["grey"], lw=0.8),
+    )
+    ax.text(0.5, 0.58, "288-pin 金手指", ha="left", va="top", fontsize=8)
+    ax.set_title(title)
+
+
+def _dram_chip(ax, cx, cy, text, color, w=1.05, h=1.25):
+    ax.add_patch(
+        Rectangle(
+            (cx - w / 2, cy - h / 2),
+            w,
+            h,
+            facecolor=color,
+            alpha=0.18,
+            edgecolor=color,
+            lw=1.2,
+        )
+    )
+    ax.text(cx, cy, text, ha="center", va="center", fontsize=7.4)
+
+
+def _flyby(ax, xs, y_bus, y_top, color, label):
+    ax.plot([min(xs) - 0.3, max(xs) + 0.3], [y_bus, y_bus], color=color, lw=1.8)
+    for x in xs:
+        ax.plot([x, x], [y_top, y_bus], color=color, lw=1.0)
+        ax.plot([x], [y_bus], "o", color=color, ms=2.6)
+    ax.text(
+        (min(xs) + max(xs)) / 2,
+        y_bus + 0.1,
+        label,
+        ha="center",
+        va="bottom",
+        fontsize=8.2,
+        color=color,
+    )
+
+
+def _ddr4_dimm(output_dir: Path | None) -> Path:
+    """288-pin DDR4 UDIMM：一个 64-bit 通道，Fly-by CA。"""
+    plt = setup_matplotlib()
+    fig, ax = plt.subplots(figsize=(10.8, 5.2))
+    ax.set_xlim(0, 14)
+    ax.set_ylim(0.35, 8.0)
+    ax.axis("off")
+    _dimm_frame(ax, 8.4, "缺口（DDR4 位置）", 5.6, "DDR4 UDIMM 正视示意（288-pin，1 Rank）")
+
+    centers = [1.45 + 1.42 * i for i in range(9)]
+    for i, cx in enumerate(centers):
+        _dram_chip(
+            ax,
+            cx,
+            5.55,
+            "DRAM\n×8" if i < 8 else "ECC\n×8",
+            PRIMARY if i < 8 else SECONDARY,
+        )
+    _flyby(ax, centers, 6.62, 6.18, ACCENT, "Fly-by CA 总线：命令/地址依次串过各颗粒")
+
+    ax.plot([0.85, 13.35], [4.35, 4.35], color=OKABE_ITO["grey"], lw=1.0)
+    for x in (0.85, 13.35):
+        ax.plot([x, x], [4.23, 4.47], color=OKABE_ITO["grey"], lw=1.0)
+    ax.text(
+        7.1,
+        4.08,
+        "1–2 个 Rank；本图 1 Rank：8 颗 ×8 = 64-bit，ECC 再加 1 颗 ×8 → 72-bit",
+        ha="center",
+        va="center",
+        fontsize=8.2,
+    )
+
+    ax.add_patch(
+        Rectangle(
+            (0.85, 3.0), 1.2, 0.7, facecolor=OKABE_ITO["sky_blue"], alpha=0.2,
+            edgecolor=OKABE_ITO["sky_blue"], lw=1.2,
+        )
+    )
+    ax.text(1.45, 3.35, "SPD\nEEPROM", ha="center", va="center", fontsize=7.2)
+    ax.text(
+        7.7,
+        3.35,
+        "SPD 记录容量/时序/组织，上电由内存控制器读取",
+        ha="center",
+        va="center",
+        fontsize=8.2,
+    )
+    ax.text(
+        7.7,
+        2.7,
+        "VDD 1.2 V · VPP 2.5 V · VDDSPD 3.3 V",
+        ha="center",
+        va="center",
+        fontsize=8.2,
+    )
+    ax.annotate(
+        "ODT：每颗 DRAM 内建端接\n抑制 Fly-by 末端反射",
+        xy=(11.39, 4.95),
+        xytext=(12.9, 2.55),
+        ha="right",
+        va="center",
+        fontsize=7.8,
+        arrowprops=dict(arrowstyle="->", color=SECONDARY, lw=0.9),
+    )
+
+    fig.tight_layout()
+    return save_svg(fig, "6.2", "ddr4-dimm", output_dir)
+
+
+def _ddr5_dimm(output_dir: Path | None) -> Path:
+    """288-pin DDR5 UDIMM：A/B 两个 32-bit 子通道与板载 PMIC。"""
+    plt = setup_matplotlib()
+    fig, ax = plt.subplots(figsize=(10.8, 5.5))
+    ax.set_xlim(0, 14)
+    ax.set_ylim(0.35, 8.3)
+    ax.axis("off")
+    _dimm_frame(
+        ax,
+        9.6,
+        "缺口（DDR5 位置，与 DDR4 不同）",
+        6.1,
+        "DDR5 UDIMM 正视示意（288-pin，1 Rank）",
+    )
+
+    ch_a = [2.15, 3.45, 4.75, 6.05]
+    ch_b = [7.95, 9.25, 10.55, 11.85]
+    for cx in ch_a:
+        _dram_chip(ax, cx, 5.95, "DRAM\n×8", PRIMARY, w=1.0)
+    for cx in ch_b:
+        _dram_chip(ax, cx, 5.95, "DRAM\n×8", ACCENT, w=1.0)
+    _flyby(ax, ch_a, 7.05, 6.58, PRIMARY, "CA 总线 A")
+    _flyby(ax, ch_b, 7.05, 6.58, ACCENT, "CA 总线 B")
+    ax.annotate(
+        "片上 ECC（每颗内部）",
+        xy=(6.35, 6.6),
+        xytext=(7.0, 7.22),
+        ha="center",
+        va="bottom",
+        fontsize=8,
+        color=SECONDARY,
+        arrowprops=dict(arrowstyle="->", color=SECONDARY, lw=0.8),
+    )
+
+    for x0, x1, color, label in (
+        (1.45, 6.75, PRIMARY, "Subchannel A：4 颗 ×8 = 32-bit"),
+        (7.25, 12.55, ACCENT, "Subchannel B：4 颗 ×8 = 32-bit"),
+    ):
+        ax.plot([x0, x1], [4.95, 4.95], color=color, lw=1.1)
+        for x in (x0, x1):
+            ax.plot([x, x], [4.83, 5.07], color=color, lw=1.1)
+        ax.text(
+            (x0 + x1) / 2, 4.62, label, ha="center", va="center",
+            fontsize=8.2, color=color,
+        )
+    ax.text(
+        7.0, 4.12, "两条子通道合起来 = 64-bit（1 Rank）", ha="center",
+        va="center", fontsize=8.2,
+    )
+
+    ax.add_patch(
+        Rectangle(
+            (6.25, 2.95), 1.5, 0.75, facecolor=OKABE_ITO["orange"], alpha=0.2,
+            edgecolor=OKABE_ITO["orange"], lw=1.2,
+        )
+    )
+    ax.text(7.0, 3.325, "PMIC", ha="center", va="center", fontsize=8)
+    ax.add_patch(
+        Rectangle(
+            (0.95, 2.95), 1.35, 0.75, facecolor=OKABE_ITO["sky_blue"], alpha=0.2,
+            edgecolor=OKABE_ITO["sky_blue"], lw=1.2,
+        )
+    )
+    ax.text(1.625, 3.325, "SPD\nHub", ha="center", va="center", fontsize=7.2)
+    ax.add_patch(
+        Rectangle(
+            (11.7, 2.95), 1.4, 0.75, facecolor=OKABE_ITO["yellow"], alpha=0.35,
+            edgecolor=OKABE_ITO["orange"], lw=1.2,
+        )
+    )
+    ax.text(12.4, 3.325, "温度\n传感器", ha="center", va="center", fontsize=7.2)
+
+    ax.text(
+        7.0, 2.68,
+        "板上 PMIC：5 V（UDIMM）/ 12 V（RDIMM、LRDIMM）→ VDD 1.1 V",
+        ha="center", va="center", fontsize=8.2,
+    )
+    ax.text(
+        7.0, 2.18,
+        "32-bit × BL16 = 64 B（一个缓存行）",
+        ha="center", va="center", fontsize=8.4,
+    )
+    ax.text(
+        7.0, 1.8,
+        "双 Rank：每子通道 8 颗，全条 16 颗",
+        ha="center", va="center", fontsize=8.2,
+    )
+
+    fig.tight_layout()
+    return save_svg(fig, "6.2", "ddr5-dimm", output_dir)
+
+
 def build(output_dir: Path | None = None) -> list[Path]:
-    return [_bank_timing(output_dir), _training(output_dir)]
+    return [
+        _bank_timing(output_dir),
+        _training(output_dir),
+        _ddr4_dimm(output_dir),
+        _ddr5_dimm(output_dir),
+    ]

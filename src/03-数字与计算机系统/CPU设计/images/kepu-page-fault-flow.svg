@@ -98,7 +98,7 @@
 <title>upd</title>
 <path fill="#e8f5ee" stroke="#009e73" stroke-width="1.3" d="M126.78,-154C126.78,-154 12,-154 12,-154 6,-154 0,-148 0,-142 0,-142 0,-130 0,-130 0,-124 6,-118 12,-118 12,-118 126.78,-118 126.78,-118 132.78,-118 138.78,-124 138.78,-130 138.78,-130 138.78,-142 138.78,-142 138.78,-148 132.78,-154 126.78,-154"/>
 <text xml:space="preserve" text-anchor="middle" x="69.39" y="-139.25" font-family="WenQuanYi Zen Hei" font-size="10.00">更新 PTE：PPN、V=1、权限</text>
-<text xml:space="preserve" text-anchor="middle" x="69.39" y="-126.5" font-family="WenQuanYi Zen Hei" font-size="10.00">并刷新 TLB（tlbi/sfence）</text>
+<text xml:space="preserve" text-anchor="middle" x="69.39" y="-126.5" font-family="WenQuanYi Zen Hei" font-size="10.00">失效 TLB（TLBI / INVLPG）</text>
 </g>
 <!-- disk&#45;&gt;upd -->
 <g id="edge6" class="edge">

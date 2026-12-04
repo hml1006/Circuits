@@ -54,7 +54,7 @@ digraph page_fault {
   legal[label="检查地址是否合法\n（属于进程映射？）"];
   alloc[label="分配物理页帧\n（或从页缓存取页）"];
   disk [label="从磁盘 / 文件读入\n4 KiB 数据"];
-  upd  [label="更新 PTE：PPN、V=1、权限\n并刷新 TLB（tlbi/sfence）", fillcolor="#E8F5EE", color="#009E73"];
+  upd  [label="更新 PTE：PPN、V=1、权限\n失效 TLB（TLBI / INVLPG）", fillcolor="#E8F5EE", color="#009E73"];
   ret  [label="返回用户态\n重新执行同一条 LDR", fillcolor="#E8F5EE", color="#009E73"];
   done [label="LDR 成功：x1 得到数据", fillcolor="#E8F5EE", color="#009E73"];
 

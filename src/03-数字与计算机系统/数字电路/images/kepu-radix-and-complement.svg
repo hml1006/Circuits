@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="710.916423pt" height="305.427187pt" viewBox="0 0 710.916423 305.427187" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 305.427187 
+L 710.916423 305.427187 
+L 710.916423 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0072b2" x="17.647902" y="52.462919" transform="rotate(-0 17.647902 52.462919)">整数：除 2 取余</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #d55e00" x="191.779596" y="52.462919" transform="rotate(-0 191.779596 52.462919)">小数：乘 2 取整</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start" x="17.647902" y="76.769275" transform="rotate(-0 17.647902 76.769275)">13 ÷ 2 = 6 余 1</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start" x="17.647902" y="98.374925" transform="rotate(-0 17.647902 98.374925)">6 ÷ 2 = 3 余 0</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start" x="17.647902" y="119.980575" transform="rotate(-0 17.647902 119.980575)">3 ÷ 2 = 1 余 1</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start" x="17.647902" y="141.586225" transform="rotate(-0 17.647902 141.586225)">1 ÷ 2 = 0 余 1</text>
+   </g>
+   <g id="patch_2">
+    <path d="M 130.833503 74.721163 
+Q 130.833503 111.880777 130.833503 147.475145 
+" style="fill: none; stroke: #0072b2; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 133.233503 142.675145 
+L 130.833503 147.475145 
+L 128.433503 142.675145 
+" style="fill: none; stroke: #0072b2; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0072b2" x="136.057454" y="151.038697" transform="rotate(-0 136.057454 151.038697)">从下往上读：1101</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start" x="191.779596" y="76.769275" transform="rotate(-0 191.779596 76.769275)">0.625 × 2 = 1.25 → 1</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start" x="191.779596" y="98.374925" transform="rotate(-0 191.779596 98.374925)">0.25 × 2 = 0.5 → 0</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start" x="191.779596" y="119.980575" transform="rotate(-0 191.779596 119.980575)">0.5 × 2 = 1.0 → 1</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #d55e00" x="191.779596" y="141.586225" transform="rotate(-0 191.779596 141.586225)">从上往下读：.101</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start" x="17.647902" y="214.505294" transform="rotate(-0 17.647902 214.505294)">13.625 = 1101.101</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #999999" x="17.647902" y="246.913769" transform="rotate(-0 17.647902 246.913769)">按权展开：8 + 4 + 0 + 1 + 0.5 + 0 + 0.125 = 13.625</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start" x="17.647902" y="268.519419" transform="rotate(-0 17.647902 268.519419)">每位权重是 2 的幂，小数点右移一位权重减半</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="181.331694" y="18.156562" transform="rotate(-0 181.331694 18.156562)">十进制 13.625 → 二进制 1101.101</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_1">
+    <path d="M 624.286639 158.690698 
+L 624.1862 154.439388 
+L 623.885108 150.197564 
+L 623.384034 145.974692 
+L 622.684096 141.780195 
+L 621.786856 137.623431 
+L 620.694317 133.513676 
+L 619.408915 129.460102 
+L 617.933521 125.471752 
+L 616.271424 121.557527 
+L 614.426335 117.72616 
+L 612.402371 113.986201 
+L 610.204047 110.345996 
+L 607.836269 106.813666 
+L 605.304321 103.397094 
+L 602.613852 100.103904 
+L 599.770866 96.941444 
+L 596.781706 93.916771 
+L 593.653043 91.036634 
+L 590.391858 88.307459 
+L 587.005427 85.735337 
+L 583.501308 83.326007 
+L 579.887319 81.084844 
+L 576.171524 79.016851 
+L 572.362216 77.126642 
+L 568.467893 75.418434 
+L 564.497246 73.896038 
+L 560.459135 72.562853 
+L 556.362571 71.421853 
+L 552.216693 70.475583 
+L 548.030755 69.726156 
+L 543.814095 69.175244 
+L 539.576123 68.824076 
+L 535.326296 68.673435 
+L 531.074096 68.723658 
+L 526.829012 68.974632 
+L 522.600517 69.425798 
+L 518.398045 70.07615 
+L 514.230975 70.924234 
+L 510.108604 71.96816 
+L 506.040131 73.205598 
+L 502.034635 74.633787 
+L 498.101053 76.24954 
+L 494.248162 78.049251 
+L 490.484561 80.028904 
+L 486.818647 82.184083 
+L 483.258599 84.509978 
+L 479.812363 87.001399 
+L 476.487628 89.652787 
+L 473.291812 92.458226 
+L 470.232047 95.411455 
+L 467.31516 98.505885 
+L 464.547661 101.734611 
+L 461.935723 105.090428 
+L 459.485177 108.565848 
+L 457.201489 112.153116 
+L 455.089756 115.844228 
+L 453.154689 119.630947 
+L 451.400607 123.504824 
+L 449.831424 127.457214 
+L 448.450641 131.479298 
+L 447.261338 135.562102 
+L 446.266171 139.696514 
+L 445.46736 143.87331 
+L 444.866686 148.083169 
+L 444.465491 152.316698 
+L 444.264669 156.56445 
+L 444.264669 160.816946 
+L 444.465491 165.064698 
+L 444.866686 169.298227 
+L 445.46736 173.508086 
+L 446.266171 177.684882 
+L 447.261338 181.819294 
+L 448.450641 185.902098 
+L 449.831424 189.924182 
+L 451.400607 193.876572 
+L 453.154689 197.750449 
+L 455.089756 201.537168 
+L 457.201489 205.22828 
+L 459.485177 208.815548 
+L 461.935723 212.290968 
+L 464.547661 215.646785 
+L 467.31516 218.875511 
+L 470.232047 221.969941 
+L 473.291812 224.92317 
+L 476.487628 227.728609 
+L 479.812363 230.379997 
+L 483.258599 232.871418 
+L 486.818647 235.197313 
+L 490.484561 237.352492 
+L 494.248162 239.332145 
+L 498.101053 241.131856 
+L 502.034635 242.747609 
+L 506.040131 244.175797 
+L 510.108604 245.413235 
+L 514.230975 246.457161 
+L 518.398045 247.305246 
+L 522.600517 247.955597 
+L 526.829012 248.406764 
+L 531.074096 248.657738 
+L 535.326296 248.707961 
+L 539.576123 248.55732 
+L 543.814095 248.206152 
+L 548.030755 247.65524 
+L 552.216693 246.905813 
+L 556.362571 245.959543 
+L 560.459135 244.818543 
+L 564.497246 243.485358 
+L 568.467893 241.962962 
+L 572.362216 240.254754 
+L 576.171524 238.364544 
+L 579.887319 236.296551 
+L 583.501308 234.055389 
+L 587.005427 231.646059 
+L 590.391858 229.073937 
+L 593.653043 226.344762 
+L 596.781706 223.464625 
+L 599.770866 220.439952 
+L 602.613852 217.277492 
+L 605.304321 213.984302 
+L 607.836269 210.56773 
+L 610.204047 207.0354 
+L 612.402371 203.395195 
+L 614.426335 199.655236 
+L 616.271424 195.823869 
+L 617.933521 191.909644 
+L 619.408915 187.921294 
+L 620.694317 183.867719 
+L 621.786856 179.757965 
+L 622.684096 175.601201 
+L 623.384034 171.406704 
+L 623.885108 167.183831 
+L 624.1862 162.942008 
+L 624.286639 158.690698 
+L 624.286639 158.690698 
+" clip-path="url(#p0848ea31d5)" style="fill: none; stroke: #999999; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <defs>
+     <path id="m5a8176600c" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #0072b2"/>
+    </defs>
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#m5a8176600c" x="534.263098" y="68.667156" style="fill: #0072b2; stroke: #0072b2"/>
+    </g>
+   </g>
+   <g id="line2d_3">
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#m5a8176600c" x="568.713615" y="75.51979" style="fill: #0072b2; stroke: #0072b2"/>
+    </g>
+   </g>
+   <g id="line2d_4">
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#m5a8176600c" x="597.919354" y="95.034441" style="fill: #0072b2; stroke: #0072b2"/>
+    </g>
+   </g>
+   <g id="line2d_5">
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#m5a8176600c" x="617.434005" y="124.24018" style="fill: #0072b2; stroke: #0072b2"/>
+    </g>
+   </g>
+   <g id="line2d_6">
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#m5a8176600c" x="624.286639" y="158.690698" style="fill: #0072b2; stroke: #0072b2"/>
+    </g>
+   </g>
+   <g id="line2d_7">
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#m5a8176600c" x="617.434005" y="193.141216" style="fill: #0072b2; stroke: #0072b2"/>
+    </g>
+   </g>
+   <g id="line2d_8">
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#m5a8176600c" x="597.919354" y="222.346955" style="fill: #0072b2; stroke: #0072b2"/>
+    </g>
+   </g>
+   <g id="line2d_9">
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#m5a8176600c" x="568.713615" y="241.861606" style="fill: #0072b2; stroke: #0072b2"/>
+    </g>
+   </g>
+   <g id="line2d_10">
+    <defs>
+     <path id="ma04ca33aef" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #d55e00"/>
+    </defs>
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#ma04ca33aef" x="534.263098" y="248.71424" style="fill: #d55e00; stroke: #d55e00"/>
+    </g>
+   </g>
+   <g id="line2d_11">
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#ma04ca33aef" x="499.81258" y="241.861606" style="fill: #d55e00; stroke: #d55e00"/>
+    </g>
+   </g>
+   <g id="line2d_12">
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#ma04ca33aef" x="470.606841" y="222.346955" style="fill: #d55e00; stroke: #d55e00"/>
+    </g>
+   </g>
+   <g id="line2d_13">
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#ma04ca33aef" x="451.09219" y="193.141216" style="fill: #d55e00; stroke: #d55e00"/>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#ma04ca33aef" x="444.239556" y="158.690698" style="fill: #d55e00; stroke: #d55e00"/>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#ma04ca33aef" x="451.09219" y="124.24018" style="fill: #d55e00; stroke: #d55e00"/>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#ma04ca33aef" x="470.606841" y="95.034441" style="fill: #d55e00; stroke: #d55e00"/>
+    </g>
+   </g>
+   <g id="line2d_17">
+    <g clip-path="url(#p0848ea31d5)">
+     <use xlink:href="#ma04ca33aef" x="499.81258" y="75.51979" style="fill: #d55e00; stroke: #d55e00"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0072b2" x="534.263098" y="55.460966" transform="rotate(-0 534.263098 55.460966)">0</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0072b2" x="574.914709" y="63.547074" transform="rotate(-0 574.914709 63.547074)">1</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0072b2" x="609.377481" y="86.574362" transform="rotate(-0 609.377481 86.574362)">2</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0072b2" x="632.404769" y="121.037134" transform="rotate(-0 632.404769 121.037134)">3</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0072b2" x="640.490877" y="161.688745" transform="rotate(-0 640.490877 161.688745)">4</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0072b2" x="632.404769" y="202.340356" transform="rotate(-0 632.404769 202.340356)">5</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0072b2" x="609.377481" y="236.803128" transform="rotate(-0 609.377481 236.803128)">6</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0072b2" x="574.914709" y="259.830416" transform="rotate(-0 574.914709 259.830416)">7</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #d55e00" x="534.263098" y="267.916524" transform="rotate(-0 534.263098 267.916524)">-8</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #d55e00" x="493.611486" y="259.830416" transform="rotate(-0 493.611486 259.830416)">-7</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #d55e00" x="459.148715" y="236.803128" transform="rotate(-0 459.148715 236.803128)">-6</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #d55e00" x="436.121427" y="202.340356" transform="rotate(-0 436.121427 202.340356)">-5</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #d55e00" x="428.035318" y="161.688745" transform="rotate(-0 428.035318 161.688745)">-4</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #d55e00" x="436.121427" y="121.037134" transform="rotate(-0 436.121427 121.037134)">-3</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #d55e00" x="459.148715" y="86.574362" transform="rotate(-0 459.148715 86.574362)">-2</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #d55e00" x="493.611486" y="63.547074" transform="rotate(-0 493.611486 63.547074)">-1</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 566.863125 241.097169 
+Q 549.304735 234.318926 537.134269 245.914454 
+" style="fill: none; stroke: #e69f00; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 542.264991 244.341022 
+L 537.134269 245.914454 
+L 538.953956 240.865817 
+" style="fill: none; stroke: #e69f00; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 9.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #e69f00" x="673.799587" y="214.505294" transform="rotate(-0 673.799587 214.505294)">7+1 回绕到 -8</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 501.229673 74.105391 
+Q 514.857589 61.123806 530.53905 67.179241 
+" style="fill: none; stroke: #009e73; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 526.925848 63.211273 
+L 530.53905 67.179241 
+L 525.196754 67.689022 
+" style="fill: none; stroke: #009e73; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 9.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #009e73" x="655.794879" y="102.876102" transform="rotate(-0 655.794879 102.876102)">-1+1 回绕到 0</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #999999" x="534.263098" y="145.591734" transform="rotate(-0 534.263098 145.591734)">同一串比特</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0072b2" x="534.263098" y="163.523786" transform="rotate(-0 534.263098 163.523786)">无符号：0…15</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #d55e00" x="534.263098" y="181.708963" transform="rotate(-0 534.263098 181.708963)">补码：-8…7</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="534.263098" y="18.156562" transform="rotate(-0 534.263098 18.156562)">4 位补码：把 0～15 的计数环读成 -8～7</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0848ea31d5">
+   <rect x="376.7219" y="28.156562" width="315.082396" height="270.070625"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,7 @@
+# Python 依赖（安装到仓库 venv）
+# venv/bin/pip install -r tools/kepu/requirements.txt
+schemdraw>=0.23
+matplotlib>=3.8
+
+# graphviz 不通过 pip 安装：使用系统命令 dot（14.x 已验证）
+# 系统还需中文字体 WenQuanYi Zen Hei（Debian/Ubuntu: fonts-wqy-zenhei）

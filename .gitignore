@@ -1,3 +1,5 @@
 .trae/
 *.py
+!tools/**/*.py
+tools/**/__pycache__/
 book/

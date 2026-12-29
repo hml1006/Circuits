@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="607.68pt" height="290.900313pt" viewBox="0 0 607.68 290.900313" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 290.900313 
+L 607.68 290.900313 
+L 607.68 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 26.976 148.945241 
+L 244.512 148.945241 
+L 244.512 51.622134 
+L 26.976 51.622134 
+z
+" clip-path="url(#p32eb5fdc8e)" style="fill: #0072b2; opacity: 0.16; stroke: #0072b2; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 363.168 148.945241 
+L 580.704 148.945241 
+L 580.704 51.622134 
+L 363.168 51.622134 
+z
+" clip-path="url(#p32eb5fdc8e)" style="fill: #009e73; opacity: 0.16; stroke: #009e73; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 244.512 74.081312 
+Q 303.84 74.081312 361.490949 74.081312 
+" clip-path="url(#p32eb5fdc8e)" style="fill: none; stroke: #0072b2; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 356.690949 71.681312 
+L 361.490949 74.081312 
+L 356.690949 76.481312 
+z
+" clip-path="url(#p32eb5fdc8e)" style="fill: #0072b2; stroke: #0072b2; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 363.168 118.99967 
+Q 303.84 118.99967 246.189051 118.99967 
+" clip-path="url(#p32eb5fdc8e)" style="fill: none; stroke: #d55e00; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 250.989051 121.39967 
+L 246.189051 118.99967 
+L 250.989051 116.59967 
+z
+" clip-path="url(#p32eb5fdc8e)" style="fill: #d55e00; stroke: #d55e00; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 26.976 268.727527 
+L 580.704 268.727527 
+L 580.704 178.890812 
+L 26.976 178.890812 
+z
+" clip-path="url(#p32eb5fdc8e)" style="fill: #56b4e9; opacity: 0.16; stroke: #56b4e9; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(118.7865 76.072437)">发送端 Tx</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(135.744 84.083687)"/>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(99.744 97.489312)">信用计数（模运算）</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(87.27525 108.433687)">Limit：对端公告的信用上限</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(76.493375 119.241812)">Consumed：已发 TLP 消耗的信用</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(73.46525 130.045562)">仅当 Consumed &lt; Limit 才允许发送</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(454.501625 76.061187)">接收端 Rx</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(471.936 84.083687)"/>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(444.337875 97.661187)">6 类接收缓冲：</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(410.981625 107.784937)">Posted / Non-Posted / Completion</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(426.37225 119.245562)">的 Header 与 Data 分开计</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(439.936 130.154937)">处理完即归还信用</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0072b2" x="303.84" y="67.987914" transform="rotate(-0 303.84 67.987914)">TLP：消耗 1 份信用</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #d55e00" x="303.84" y="133.119532" transform="rotate(-0 303.84 133.119532)">InitFC / 归还信用 DLLP：Limit 上调</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(249.18375 215.67667)">为什么比“发一个等一个确认”快</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(129.18375 226.617295)">只要每个设备的缓冲足够大、不触及信用上限，发送就无需停顿；信用回传的往返延迟被“额度”吸收</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(143.203125 237.386045)">同时承载的未确认 TLP 数受两个上限约束：发送端重放缓冲区大小、接收端发放的信用额度</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="303.84" y="15.676562" transform="rotate(-0 303.84 15.676562)">信用流控：先记账再发送，回传延迟不影响吞吐</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p32eb5fdc8e">
+   <rect x="7.2" y="21.676562" width="593.28" height="262.02375"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="804.774844pt" height="290.645625pt" viewBox="0 0 804.774844 290.645625" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 290.645625 
+L 804.774844 290.645625 
+L 804.774844 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #999999" x="19.114691" y="40.060552" transform="rotate(-0 19.114691 40.060552)">1</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #222222" x="27.057818" y="39.975513" transform="rotate(-0 27.057818 39.975513)">always_ff @(posedge clk) begin</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #999999" x="19.114691" y="58.587577" transform="rotate(-0 19.114691 58.587577)">2</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #222222" x="27.057818" y="58.483944" transform="rotate(-0 27.057818 58.483944)">  if (!rst_n) state &lt;= IDLE;</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #009e73" x="241.522255" y="58.905046" transform="rotate(-0 241.522255 58.905046)">复位/正常都走过</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #999999" x="19.114691" y="77.114602" transform="rotate(-0 19.114691 77.114602)">3</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #222222" x="27.057818" y="77.029563" transform="rotate(-0 27.057818 77.029563)">  else case (state)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #999999" x="19.114691" y="95.641627" transform="rotate(-0 19.114691 95.641627)">4</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #222222" x="27.057818" y="95.537994" transform="rotate(-0 27.057818 95.537994)">    IDLE: if (start &amp;&amp; !busy) state &lt;= RUN;</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #009e73" x="241.522255" y="95.959096" transform="rotate(-0 241.522255 95.959096)">两种结果都走过</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #999999" x="19.114691" y="114.168652" transform="rotate(-0 19.114691 114.168652)">5</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #222222" x="27.057818" y="114.065019" transform="rotate(-0 27.057818 114.065019)">    RUN : if (done) state &lt;= DONE;</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #e69f00" x="241.522255" y="114.482183" transform="rotate(-0 241.522255 114.482183)">只走 done=1，缺 done=0</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #999999" x="19.114691" y="132.695677" transform="rotate(-0 19.114691 132.695677)">6</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #222222" x="27.057818" y="132.591771" transform="rotate(-0 27.057818 132.591771)">    DONE: state &lt;= IDLE;</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #009e73" x="241.522255" y="133.013146" transform="rotate(-0 241.522255 133.013146)">走过</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #999999" x="19.114691" y="151.222702" transform="rotate(-0 19.114691 151.222702)">7</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #222222" x="27.057818" y="151.137663" transform="rotate(-0 27.057818 151.137663)">    default: state &lt;= IDLE;</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #009e73" x="241.522255" y="151.564358" transform="rotate(-0 241.522255 151.564358)">走过（非法状态）</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #999999" x="19.114691" y="169.749727" transform="rotate(-0 19.114691 169.749727)">8</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #222222" x="27.057818" y="169.646094" transform="rotate(-0 27.057818 169.646094)">  endcase</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #999999" x="19.114691" y="188.276752" transform="rotate(-0 19.114691 188.276752)">9</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #222222" x="27.057818" y="188.173119" transform="rotate(-0 27.057818 188.173119)">end</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7.6px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="15.143127" y="218.178982" transform="rotate(-0 15.143127 218.178982)">第 2、4、5、6、7 行都执行过：行覆盖率 5/5 = 100%</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.6px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #e69f00" x="15.143127" y="233.492294" transform="rotate(-0 15.143127 233.492294)">但第 5 行只走了 done=1，if 的 false 分支没走：分支 9/10</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9.6px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="205.778182" y="15.4125" transform="rotate(-0 205.778182 15.4125)">同一段 RTL：行都走到了，分支还缺一格</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_2">
+    <path d="M 456.716364 253.000312 
+L 787.68 253.000312 
+L 787.68 21.4125 
+L 456.716364 21.4125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 456.716364 53.82272 
+L 663.568636 53.82272 
+L 663.568636 31.939219 
+L 456.716364 31.939219 
+z
+" clip-path="url(#p3a2939fc17)" style="fill: #009e73; opacity: 0.78; stroke: #009e73; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 456.716364 91.552895 
+L 642.883409 91.552895 
+L 642.883409 69.669393 
+L 456.716364 69.669393 
+z
+" clip-path="url(#p3a2939fc17)" style="fill: #e69f00; opacity: 0.78; stroke: #e69f00; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 456.716364 129.28307 
+L 611.855568 129.28307 
+L 611.855568 107.399568 
+L 456.716364 107.399568 
+z
+" clip-path="url(#p3a2939fc17)" style="fill: #e69f00; opacity: 0.78; stroke: #e69f00; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 456.716364 167.013244 
+L 622.198182 167.013244 
+L 622.198182 145.129743 
+L 456.716364 145.129743 
+z
+" clip-path="url(#p3a2939fc17)" style="fill: #e69f00; opacity: 0.78; stroke: #e69f00; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 456.716364 204.743419 
+L 508.429432 204.743419 
+L 508.429432 182.859918 
+L 456.716364 182.859918 
+z
+" clip-path="url(#p3a2939fc17)" style="fill: #e69f00; opacity: 0.78; stroke: #e69f00; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 456.716364 242.473594 
+L 587.033295 242.473594 
+L 587.033295 220.590092 
+L 456.716364 220.590092 
+z
+" clip-path="url(#p3a2939fc17)" style="fill: #e69f00; opacity: 0.78; stroke: #e69f00; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 456.716364 253.000312 
+L 456.716364 21.4125 
+" clip-path="url(#p3a2939fc17)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="mc7c4962449" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc7c4962449" x="456.716364" y="253.000312" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="456.716364" y="268.798164" transform="rotate(-0 456.716364 268.798164)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 498.086818 253.000312 
+L 498.086818 21.4125 
+" clip-path="url(#p3a2939fc17)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mc7c4962449" x="498.086818" y="253.000312" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="498.086818" y="268.798164" transform="rotate(-0 498.086818 268.798164)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 539.457273 253.000312 
+L 539.457273 21.4125 
+" clip-path="url(#p3a2939fc17)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mc7c4962449" x="539.457273" y="253.000312" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="539.457273" y="268.798164" transform="rotate(-0 539.457273 268.798164)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 580.827727 253.000312 
+L 580.827727 21.4125 
+" clip-path="url(#p3a2939fc17)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mc7c4962449" x="580.827727" y="253.000312" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="580.827727" y="268.798164" transform="rotate(-0 580.827727 268.798164)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 622.198182 253.000312 
+L 622.198182 21.4125 
+" clip-path="url(#p3a2939fc17)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mc7c4962449" x="622.198182" y="253.000312" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="622.198182" y="268.798164" transform="rotate(-0 622.198182 268.798164)">80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 663.568636 253.000312 
+L 663.568636 21.4125 
+" clip-path="url(#p3a2939fc17)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mc7c4962449" x="663.568636" y="253.000312" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="663.568636" y="268.798164" transform="rotate(-0 663.568636 268.798164)">100</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 704.939091 253.000312 
+L 704.939091 21.4125 
+" clip-path="url(#p3a2939fc17)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mc7c4962449" x="704.939091" y="253.000312" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="704.939091" y="268.798164" transform="rotate(-0 704.939091 268.798164)">120</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <path d="M 746.309545 253.000312 
+L 746.309545 21.4125 
+" clip-path="url(#p3a2939fc17)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mc7c4962449" x="746.309545" y="253.000312" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="746.309545" y="268.798164" transform="rotate(-0 746.309545 268.798164)">140</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_17">
+      <path d="M 787.68 253.000312 
+L 787.68 21.4125 
+" clip-path="url(#p3a2939fc17)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mc7c4962449" x="787.68" y="253.000312" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="787.68" y="268.798164" transform="rotate(-0 787.68 268.798164)">160</text>
+     </g>
+    </g>
+    <g id="text_36">
+     <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="622.198182" y="281.844062" transform="rotate(-0 622.198182 281.844062)">覆盖率（%）；红色竖线 = 正文典型目标</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_19">
+      <defs>
+       <path id="mb6e6e8ade8" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb6e6e8ade8" x="456.716364" y="42.880969" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_37">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end" x="449.716364" y="47.279895" transform="rotate(-0 449.716364 47.279895)">行</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mb6e6e8ade8" x="456.716364" y="80.611144" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_38">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end" x="449.716364" y="85.134035" transform="rotate(-0 449.716364 85.134035)">分支</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#mb6e6e8ade8" x="456.716364" y="118.341319" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_39">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end" x="449.716364" y="122.761944" transform="rotate(-0 449.716364 122.761944)">条件</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#mb6e6e8ade8" x="456.716364" y="156.071494" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_40">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end" x="449.716364" y="160.631337" transform="rotate(-0 449.716364 160.631337)">状态机</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#mb6e6e8ade8" x="456.716364" y="193.801668" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_41">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end" x="449.716364" y="198.313387" transform="rotate(-0 449.716364 198.313387)">翻转</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#mb6e6e8ade8" x="456.716364" y="231.531843" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_42">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end" x="449.716364" y="235.952468" transform="rotate(-0 449.716364 235.952468)">路径</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <path d="M 653.226023 42.880969 
+" clip-path="url(#p3a2939fc17)" style="fill: none; stroke: #d55e00; stroke-width: 1.6; stroke-linecap: square"/>
+    <defs>
+     <path id="m3737ee9447" d="M 0 8 
+L 0 -8 
+" style="stroke: #d55e00; stroke-width: 2.2"/>
+    </defs>
+    <g clip-path="url(#p3a2939fc17)">
+     <use xlink:href="#m3737ee9447" x="653.226023" y="42.880969" style="fill: #d55e00; stroke: #d55e00; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="line2d_26">
+    <path d="M 653.226023 80.611144 
+" clip-path="url(#p3a2939fc17)" style="fill: none; stroke: #d55e00; stroke-width: 1.6; stroke-linecap: square"/>
+    <g clip-path="url(#p3a2939fc17)">
+     <use xlink:href="#m3737ee9447" x="653.226023" y="80.611144" style="fill: #d55e00; stroke: #d55e00; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="line2d_27">
+    <path d="M 642.883409 118.341319 
+" clip-path="url(#p3a2939fc17)" style="fill: none; stroke: #d55e00; stroke-width: 1.6; stroke-linecap: square"/>
+    <g clip-path="url(#p3a2939fc17)">
+     <use xlink:href="#m3737ee9447" x="642.883409" y="118.341319" style="fill: #d55e00; stroke: #d55e00; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="line2d_28">
+    <path d="M 653.226023 156.071494 
+" clip-path="url(#p3a2939fc17)" style="fill: none; stroke: #d55e00; stroke-width: 1.6; stroke-linecap: square"/>
+    <g clip-path="url(#p3a2939fc17)">
+     <use xlink:href="#m3737ee9447" x="653.226023" y="156.071494" style="fill: #d55e00; stroke: #d55e00; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="line2d_29">
+    <path d="M 622.198182 193.801668 
+" clip-path="url(#p3a2939fc17)" style="fill: none; stroke: #d55e00; stroke-width: 1.6; stroke-linecap: square"/>
+    <g clip-path="url(#p3a2939fc17)">
+     <use xlink:href="#m3737ee9447" x="622.198182" y="193.801668" style="fill: #d55e00; stroke: #d55e00; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="line2d_30">
+    <path d="M 601.512955 231.531843 
+" clip-path="url(#p3a2939fc17)" style="fill: none; stroke: #d55e00; stroke-width: 1.6; stroke-linecap: square"/>
+    <g clip-path="url(#p3a2939fc17)">
+     <use xlink:href="#m3737ee9447" x="601.512955" y="231.531843" style="fill: #d55e00; stroke: #d55e00; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 456.716364 253.000312 
+L 456.716364 21.4125 
+" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 787.68 253.000312 
+L 787.68 21.4125 
+" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 456.716364 253.000312 
+L 787.68 253.000312 
+" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 456.716364 21.4125 
+L 787.68 21.4125 
+" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 7.6px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #ffffff" x="658.39733" y="45.159485" transform="rotate(-0 658.39733 45.159485)">100%</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #555555" x="675.979773" y="44.996274" transform="rotate(-0 675.979773 44.996274)">达标</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 7.6px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #ffffff" x="637.712102" y="82.88966" transform="rotate(-0 637.712102 82.88966)">90%</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 6.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #555555" x="675.979773" y="82.726449" transform="rotate(-0 675.979773 82.726449)">缺 1 条分支</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 7.6px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #ffffff" x="606.684261" y="120.619835" transform="rotate(-0 606.684261 120.619835)">75%</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 6.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #555555" x="675.979773" y="120.449717" transform="rotate(-0 675.979773 120.449717)">缺 busy=1、done=0</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 7.6px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #ffffff" x="617.026875" y="158.350009" transform="rotate(-0 617.026875 158.350009)">80%</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 6.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #555555" x="675.979773" y="158.15333" transform="rotate(-0 675.979773 158.15333)">转移 4/5</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 7.6px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #ffffff" x="503.258125" y="196.080184" transform="rotate(-0 503.258125 196.080184)">25%</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 6.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #555555" x="675.979773" y="195.910067" transform="rotate(-0 675.979773 195.910067)">done 缺 1-&gt;0</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 7.6px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #ffffff" x="581.861989" y="233.810359" transform="rotate(-0 581.861989 233.810359)">63%</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 6.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #555555" x="675.979773" y="233.640242" transform="rotate(-0 675.979773 233.640242)">缺 3 条路径</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 9.6px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="622.198182" y="15.4125" transform="rotate(-0 622.198182 15.4125)">六种覆盖率：行 100%，分支只有 90%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3a2939fc17">
+   <rect x="456.716364" y="21.4125" width="330.963636" height="231.587813"/>
+  </clipPath>
+ </defs>
+</svg>

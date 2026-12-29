@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="620.522438pt" height="220.176pt" viewBox="0 0 620.522438 220.176" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 220.176 
+L 620.522438 220.176 
+L 620.522438 0 
+L -0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 33.621187 92.979269 
+L 105.456187 92.979269 
+L 105.456187 75.274833 
+L 195.249937 75.274833 
+L 195.249937 92.979269 
+L 285.043687 92.979269 
+" clip-path="url(#p2895c51978)" style="fill: none; stroke: #0072b2; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 33.621187 169.69849 
+L 74.028375 169.69849 
+L 87.497437 138.223938 
+L 285.043687 138.223938 
+" clip-path="url(#p2895c51978)" style="fill: none; stroke: #0072b2; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 33.621187 169.69849 
+L 118.92525 169.69849 
+L 145.863375 138.223938 
+L 285.043687 138.223938 
+" clip-path="url(#p2895c51978)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #e69f00; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 105.456187 191.337245 
+L 105.456187 69.373354 
+" clip-path="url(#p2895c51978)" style="fill: none; stroke-dasharray: 1.2,1.98; stroke-dashoffset: 0; stroke: #999999; stroke-width: 1.2"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end" x="22.845937" y="86.628577" transform="rotate(-0 22.845937 86.628577)">CLK</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #555555" x="112.639687" y="64.25874" transform="rotate(-0 112.639687 64.25874)">采样边沿</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end" x="22.845937" y="140.622375" transform="rotate(-0 22.845937 140.622375)">1</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end" x="22.845937" y="172.096928" transform="rotate(-0 22.845937 172.096928)">0</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #0072b2" x="280.554" y="129.568436" transform="rotate(-0 280.554 129.568436)">采到 1</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #e69f00" x="280.554" y="181.501448" transform="rotate(-0 280.554 181.501448)">采到 0（应为 1）</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #555555" x="33.621187" y="203.140202" transform="rotate(-0 33.621187 203.140202)">实线 = 正常边沿，虚线 = 延迟边沿</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="159.332437" y="47.636078" transform="rotate(-0 159.332437 47.636078)">慢上升（Slow-to-Rise）</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_5">
+    <path d="M 343.941188 92.979269 
+L 415.776188 92.979269 
+L 415.776188 75.274833 
+L 505.569938 75.274833 
+L 505.569938 92.979269 
+L 595.363688 92.979269 
+" clip-path="url(#p4ce27f361d)" style="fill: none; stroke: #0072b2; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 343.941188 138.223938 
+L 384.348375 138.223938 
+L 397.817438 169.69849 
+L 595.363688 169.69849 
+" clip-path="url(#p4ce27f361d)" style="fill: none; stroke: #0072b2; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 343.941188 138.223938 
+L 429.24525 138.223938 
+L 456.183375 169.69849 
+L 595.363688 169.69849 
+" clip-path="url(#p4ce27f361d)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #e69f00; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 415.776188 191.337245 
+L 415.776188 69.373354 
+" clip-path="url(#p4ce27f361d)" style="fill: none; stroke-dasharray: 1.2,1.98; stroke-dashoffset: 0; stroke: #999999; stroke-width: 1.2"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end" x="333.165937" y="86.628577" transform="rotate(-0 333.165937 86.628577)">CLK</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #555555" x="422.959688" y="64.25874" transform="rotate(-0 422.959688 64.25874)">采样边沿</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end" x="333.165937" y="140.622375" transform="rotate(-0 333.165937 140.622375)">1</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end" x="333.165937" y="172.096928" transform="rotate(-0 333.165937 172.096928)">0</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #0072b2" x="590.874" y="129.568436" transform="rotate(-0 590.874 129.568436)">采到 0</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #e69f00" x="590.874" y="181.501448" transform="rotate(-0 590.874 181.501448)">采到 1（应为 0）</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #555555" x="343.941188" y="203.140202" transform="rotate(-0 343.941188 203.140202)">实线 = 正常边沿，虚线 = 延迟边沿</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="469.652438" y="47.636078" transform="rotate(-0 469.652438 47.636078)">慢下降（Slow-to-Fall）</text>
+   </g>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="309.482438" y="15.667188" transform="rotate(-0 309.482438 15.667188)">跳变延迟故障：时钟采样那一刻，边沿还没走到终点</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2895c51978">
+   <rect x="15.662437" y="53.636078" width="287.34" height="159.339922"/>
+  </clipPath>
+  <clipPath id="p4ce27f361d">
+   <rect x="325.982438" y="53.636078" width="287.34" height="159.339922"/>
+  </clipPath>
+ </defs>
+</svg>

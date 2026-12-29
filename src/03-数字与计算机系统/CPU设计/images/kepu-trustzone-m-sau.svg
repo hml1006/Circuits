@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="699.216459pt" height="276.257344pt" viewBox="0 0 699.216459 276.257344" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 276.257344 
+L 699.216459 276.257344 
+L 699.216459 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 40.291516 79.577442 
+L 153.191984 79.577442 
+L 153.191984 43.58126 
+L 40.291516 43.58126 
+z
+" clip-path="url(#p18e8a81415)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 40.291516 129.572139 
+L 153.191984 129.572139 
+L 153.191984 93.575957 
+L 40.291516 93.575957 
+z
+" clip-path="url(#p18e8a81415)" style="fill: #ddf2e6; stroke: #009e73; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 40.291516 179.566836 
+L 153.191984 179.566836 
+L 153.191984 143.570654 
+L 40.291516 143.570654 
+z
+" clip-path="url(#p18e8a81415)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 40.291516 229.561533 
+L 153.191984 229.561533 
+L 153.191984 193.565351 
+L 40.291516 193.565351 
+z
+" clip-path="url(#p18e8a81415)" style="fill: #ddf2e6; stroke: #009e73; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="96.74175" y="57.433047" transform="rotate(-0 96.74175 57.433047)">非安全 SRAM</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle" x="96.74175" y="72.396756" transform="rotate(-0 96.74175 72.396756)">0x2000_8000 - 0x2000_FFFF</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="159.031663" y="57.173687" transform="rotate(-0 159.031663 57.173687)">应用数据 / 非安全栈</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #999999" x="159.031663" y="73.107151" transform="rotate(-0 159.031663 73.107151)">IDAU 默认非安全</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="96.74175" y="107.427744" transform="rotate(-0 96.74175 107.427744)">安全 SRAM</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle" x="96.74175" y="122.391453" transform="rotate(-0 96.74175 122.391453)">0x2000_0000 - 0x2000_7FFF</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="159.031663" y="107.168384" transform="rotate(-0 159.031663 107.168384)">安全数据 / 安全栈 MSP_S</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #e69f00" x="159.031663" y="123.101848" transform="rotate(-0 159.031663 123.101848)">SAU 区域 1 划为安全</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="96.74175" y="157.422441" transform="rotate(-0 96.74175 157.422441)">非安全 Flash</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle" x="96.74175" y="172.38615" transform="rotate(-0 96.74175 172.38615)">0x0002_0000 - 0x000F_FFFF</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="159.031663" y="157.163081" transform="rotate(-0 159.031663 157.163081)">应用代码（非安全世界）</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #999999" x="159.031663" y="173.096545" transform="rotate(-0 159.031663 173.096545)">IDAU 默认非安全</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="96.74175" y="207.417138" transform="rotate(-0 96.74175 207.417138)">安全 Flash</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle" x="96.74175" y="222.380847" transform="rotate(-0 96.74175 222.380847)">0x0000_0000 - 0x0001_FFFF</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="159.031663" y="207.157778" transform="rotate(-0 159.031663 207.157778)">安全启动 / 密钥 / veneer</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #e69f00" x="159.031663" y="223.091242" transform="rotate(-0 159.031663 223.091242)">SAU 区域 0 划为安全</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 31.337341 234.562979 
+Q 31.337341 137.82309 31.337341 42.313039 
+" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 28.937341 47.113039 
+L 31.337341 42.313039 
+L 33.737341 47.113039 
+" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #999999" transform="translate(25.309154 154.671132) rotate(-90)">地址升高</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="40.291516" y="254.058935" transform="rotate(-0 40.291516 254.058935)">SAU 最多 8 个区域；SAU 未覆盖的地址按 IDAU 默认归属（由芯片厂商定义）。</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="192.123179" y="15.583594" transform="rotate(-0 192.123179 15.583594)">(a) 地址归属：IDAU 给默认，SAU 按区域覆盖</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 576.78012 67.943883 
+Q 576.78012 75.282151 576.78012 81.278779 
+" clip-path="url(#pd2a9fb3a21)" style="fill: none; stroke: #999999; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 578.98012 76.878779 
+L 576.78012 81.278779 
+L 574.58012 76.878779 
+z
+" clip-path="url(#pd2a9fb3a21)" style="fill: #999999; stroke: #999999; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 576.78012 119.306359 
+Q 576.78012 126.644628 576.78012 132.641256 
+" clip-path="url(#pd2a9fb3a21)" style="fill: none; stroke: #999999; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 578.98012 128.241256 
+L 576.78012 132.641256 
+L 574.58012 128.241256 
+z
+" clip-path="url(#pd2a9fb3a21)" style="fill: #999999; stroke: #999999; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 576.78012 170.668836 
+Q 576.78012 178.007104 576.78012 184.003732 
+" clip-path="url(#pd2a9fb3a21)" style="fill: none; stroke: #999999; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 578.98012 179.603732 
+L 576.78012 184.003732 
+L 574.58012 179.603732 
+z
+" clip-path="url(#pd2a9fb3a21)" style="fill: #999999; stroke: #999999; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 490.82004 66.875959 
+L 662.7402 66.875959 
+Q 668.969192 66.875959 668.969192 62.206643 
+L 668.969192 36.992337 
+Q 668.969192 32.323021 662.7402 32.323021 
+L 490.82004 32.323021 
+Q 484.591049 32.323021 484.591049 36.992337 
+L 484.591049 62.206643 
+Q 484.591049 66.875959 490.82004 66.875959 
+z
+" clip-path="url(#pd2a9fb3a21)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 490.82004 118.238436 
+L 662.7402 118.238436 
+Q 668.969192 118.238436 668.969192 113.56912 
+L 668.969192 88.354813 
+Q 668.969192 83.685497 662.7402 83.685497 
+L 490.82004 83.685497 
+Q 484.591049 83.685497 484.591049 88.354813 
+L 484.591049 113.56912 
+Q 484.591049 118.238436 490.82004 118.238436 
+z
+" clip-path="url(#pd2a9fb3a21)" style="fill: #fff4e0; stroke: #e69f00; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 490.82004 169.600912 
+L 662.7402 169.600912 
+Q 668.969192 169.600912 668.969192 164.931596 
+L 668.969192 139.71729 
+Q 668.969192 135.047973 662.7402 135.047973 
+L 490.82004 135.047973 
+Q 484.591049 135.047973 484.591049 139.71729 
+L 484.591049 164.931596 
+Q 484.591049 169.600912 490.82004 169.600912 
+z
+" clip-path="url(#pd2a9fb3a21)" style="fill: #ddf2e6; stroke: #009e73; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 490.82004 220.963389 
+L 662.7402 220.963389 
+Q 668.969192 220.963389 668.969192 216.294073 
+L 668.969192 191.079766 
+Q 668.969192 186.41045 662.7402 186.41045 
+L 490.82004 186.41045 
+Q 484.591049 186.41045 484.591049 191.079766 
+L 484.591049 216.294073 
+Q 484.591049 220.963389 490.82004 220.963389 
+z
+" clip-path="url(#pd2a9fb3a21)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(556.28012 47.789564)">非安全世界</text>
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(534.08887 56.726283)">（MSP_NS / PSP_NS）</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(547.19862 98.952005)">安全入口 veneer</text>
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(531.68012 108.288795)">（安全代码，先做检查）</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(560.38012 150.314482)">安全函数</text>
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(538.169652 159.651271)">（用安全栈 MSP_S）</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="576.78012" y="206.345353" transform="rotate(-0 576.78012 206.345353)">非安全世界继续执行</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7.9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #e69f00" x="584.25491" y="77.718465" transform="rotate(-0 584.25491 77.718465)">SG 指令（Secure Gateway）</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #e69f00" x="584.25491" y="129.204378" transform="rotate(-0 584.25491 129.204378)">合法调用：跳入安全函数</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 7.9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #e69f00" x="584.25491" y="180.566855" transform="rotate(-0 584.25491 180.566855)">BXNS 返回非安全</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(402.368364 244.8317)">SG 只能落到 veneer 入口，不能直接跳进安全函数内部（防止绕过检查）；</text>
+    <text style="font-size: 7.9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(402.368364 253.826899)">跨世界时硬件自动切栈指针：安全用 MSP_S，非安全用 MSP_NS / PSP_NS。</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="544.077916" y="15.583594" transform="rotate(-0 544.077916 15.583594)">(b) 跨世界调用：SG -&gt; veneer -&gt; 安全函数 -&gt; BXNS</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p18e8a81415">
+   <rect x="7.2" y="21.583594" width="369.846358" height="247.47375"/>
+  </clipPath>
+  <clipPath id="pd2a9fb3a21">
+   <rect x="396.139373" y="21.583594" width="295.877087" height="247.47375"/>
+  </clipPath>
+ </defs>
+</svg>

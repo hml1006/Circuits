@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="622.08pt" height="247.440937pt" viewBox="0 0 622.08 247.440937" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 247.440937 
+L 622.08 247.440937 
+L 622.08 0 
+L -0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 39.9096 67.444237 
+L 271.8504 67.444237 
+Q 272.44512 67.444237 272.44512 66.819295 
+L 272.44512 32.447438 
+Q 272.44512 31.822495 271.8504 31.822495 
+L 39.9096 31.822495 
+Q 39.31488 31.822495 39.31488 32.447438 
+L 39.31488 66.819295 
+Q 39.31488 67.444237 39.9096 67.444237 
+z
+" clip-path="url(#p49fcda631b)" style="fill: #fce9d6; stroke: #d55e00; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 33.9624 134.625595 
+L 277.7976 134.625595 
+Q 278.39232 134.625595 278.39232 134.000652 
+L 278.39232 90.254652 
+Q 278.39232 89.629709 277.7976 89.629709 
+L 33.9624 89.629709 
+Q 33.36768 89.629709 33.36768 90.254652 
+L 33.36768 134.000652 
+Q 33.36768 134.625595 33.9624 134.625595 
+z
+" clip-path="url(#p49fcda631b)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 33.9624 197.11988 
+L 277.7976 197.11988 
+Q 278.39232 197.11988 278.39232 196.494937 
+L 278.39232 152.748937 
+Q 278.39232 152.123995 277.7976 152.123995 
+L 33.9624 152.123995 
+Q 33.36768 152.123995 33.36768 152.748937 
+L 33.36768 196.494937 
+Q 33.36768 197.11988 33.9624 197.11988 
+z
+" clip-path="url(#p49fcda631b)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 155.88 66.819295 
+L 155.88 90.254652 
+" clip-path="url(#p49fcda631b)" style="fill: none; stroke: #555555; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 155.88 134.000652 
+L 155.88 152.748938 
+" clip-path="url(#p49fcda631b)" style="fill: none; stroke: #555555; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(93.156328 47.432233)">EMI 电磁干扰（设备向外发射）</text>
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(133.38 57.433835)">对外：吵人</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(106.780578 110.105519)">传导发射  150 kHz-30 MHz</text>
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(74.631453 119.227058)">经电源线、信号线走；分差模 DM 与共模 CM</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(97.515859 172.13343)">辐射发射  30 MHz-1 GHz 及以上</text>
+    <!-- 经空间电磁波走；短天线模型 E 随 $f^2$ 增大 -->
+    <g transform="translate(79.374 182.21975)">
+     <text>
+      <tspan x="0" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">经</tspan>
+      <tspan x="8.1875" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">空</tspan>
+      <tspan x="16.375" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">间</tspan>
+      <tspan x="24.5625" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">电</tspan>
+      <tspan x="32.75" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">磁</tspan>
+      <tspan x="40.9375" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">波</tspan>
+      <tspan x="49.125" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">走</tspan>
+      <tspan x="57.3125" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">；</tspan>
+      <tspan x="65.5" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">短</tspan>
+      <tspan x="73.6875" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">天</tspan>
+      <tspan x="81.875" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">线</tspan>
+      <tspan x="90.0625" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">模</tspan>
+      <tspan x="98.25" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">型</tspan>
+      <tspan x="106.4375" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'"> </tspan>
+      <tspan x="108.892151" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">E</tspan>
+      <tspan x="113.473633" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'"> </tspan>
+      <tspan x="115.928284" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">随</tspan>
+      <tspan x="124.115784" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'"> </tspan>
+      <tspan x="133.932501" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'"> </tspan>
+      <tspan x="136.387152" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">增</tspan>
+      <tspan x="144.574652" y="-0.358713" style="font-weight: 500; font-size: 8.2px; font-family: 'WenQuanYi Zen Hei'">大</tspan>
+      <tspan x="126.570435" y="-0.358713" style="font-style: oblique; font-size: 8.2px; font-family: 'DejaVu Sans'">f</tspan>
+      <tspan x="130.061887" y="-3.745313" style="font-size: 5.74px; font-family: 'DejaVu Sans'">2</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #555555" x="155.88" y="223.055009" transform="rotate(-0 155.88 223.055009)">目标：对外发射压在标准限值以下</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="155.88" y="15.510938" transform="rotate(-0 155.88 15.510938)">(a) EMI：我别吵到别人</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 350.2296 67.444237 
+L 582.1704 67.444237 
+Q 582.76512 67.444237 582.76512 66.819295 
+L 582.76512 32.447438 
+Q 582.76512 31.822495 582.1704 31.822495 
+L 350.2296 31.822495 
+Q 349.63488 31.822495 349.63488 32.447438 
+L 349.63488 66.819295 
+Q 349.63488 67.444237 350.2296 67.444237 
+z
+" clip-path="url(#p9d56a7a6a2)" style="fill: #dff0e4; stroke: #009e73; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 363.6108 99.003852 
+L 568.7892 99.003852 
+Q 569.38392 99.003852 569.38392 98.378909 
+L 569.38392 79.00568 
+Q 569.38392 78.380737 568.7892 78.380737 
+L 363.6108 78.380737 
+Q 363.01608 78.380737 363.01608 79.00568 
+L 363.01608 98.378909 
+Q 363.01608 99.003852 363.6108 99.003852 
+z
+" clip-path="url(#p9d56a7a6a2)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 363.6108 124.626509 
+L 568.7892 124.626509 
+Q 569.38392 124.626509 569.38392 124.001566 
+L 569.38392 104.628338 
+Q 569.38392 104.003395 568.7892 104.003395 
+L 363.6108 104.003395 
+Q 363.01608 104.003395 363.01608 104.628338 
+L 363.01608 124.001566 
+Q 363.01608 124.626509 363.6108 124.626509 
+z
+" clip-path="url(#p9d56a7a6a2)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 363.6108 150.249166 
+L 568.7892 150.249166 
+Q 569.38392 150.249166 569.38392 149.624223 
+L 569.38392 130.250995 
+Q 569.38392 129.626052 568.7892 129.626052 
+L 363.6108 129.626052 
+Q 363.01608 129.626052 363.01608 130.250995 
+L 363.01608 149.624223 
+Q 363.01608 150.249166 363.6108 150.249166 
+z
+" clip-path="url(#p9d56a7a6a2)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 363.6108 175.871823 
+L 568.7892 175.871823 
+Q 569.38392 175.871823 569.38392 175.24688 
+L 569.38392 155.873652 
+Q 569.38392 155.248709 568.7892 155.248709 
+L 363.6108 155.248709 
+Q 363.01608 155.248709 363.01608 155.873652 
+L 363.01608 175.24688 
+Q 363.01608 175.871823 363.6108 175.871823 
+z
+" clip-path="url(#p9d56a7a6a2)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 363.6108 201.49448 
+L 568.7892 201.49448 
+Q 569.38392 201.49448 569.38392 200.869537 
+L 569.38392 181.496309 
+Q 569.38392 180.871366 568.7892 180.871366 
+L 363.6108 180.871366 
+Q 363.01608 180.871366 363.01608 181.496309 
+L 363.01608 200.869537 
+Q 363.01608 201.49448 363.6108 201.49448 
+z
+" clip-path="url(#p9d56a7a6a2)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 466.2 66.819295 
+L 466.2 77.755795 
+" clip-path="url(#p9d56a7a6a2)" style="fill: none; stroke: #555555; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(397.359141 47.550358)">EMS 电磁抗扰度（抵抗外界骚扰）</text>
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(443.7 57.55196)">对内：抗吵</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="466.2" y="91.243103" transform="rotate(-0 466.2 91.243103)">ESD 静电放电</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="466.2" y="116.965698" transform="rotate(-0 466.2 116.965698)">EFT/B 电快速瞬变脉冲群</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="466.2" y="142.596043" transform="rotate(-0 466.2 142.596043)">Surge 浪涌</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="466.2" y="168.10659" transform="rotate(-0 466.2 168.10659)">CS 传导抗扰</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="466.2" y="193.729247" transform="rotate(-0 466.2 193.729247)">RS 辐射抗扰</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #555555" x="466.2" y="223.055009" transform="rotate(-0 466.2 223.055009)">目标：被干扰时功能不失效、不损坏</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="466.2" y="15.510938" transform="rotate(-0 466.2 15.510938)">(b) EMS：我别被别人吵坏</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p49fcda631b">
+   <rect x="7.2" y="21.510938" width="297.36" height="218.73"/>
+  </clipPath>
+  <clipPath id="p9d56a7a6a2">
+   <rect x="317.52" y="21.510938" width="297.36" height="218.73"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="679.68pt" height="247.653437pt" viewBox="0 0 679.68 247.653437" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 247.653437 
+L 679.68 247.653437 
+L 679.68 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 16.817531 84.184241 
+L 260.461647 84.184241 
+L 260.461647 52.930402 
+L 16.817531 52.930402 
+z
+" clip-path="url(#pba4b0136f1)" style="fill: #e69f00; opacity: 0.16; stroke: #e69f00; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 77.72856 131.065 
+L 154.668807 131.065 
+L 154.668807 99.811161 
+L 77.72856 99.811161 
+z
+" clip-path="url(#pba4b0136f1)" style="fill: #0072b2; opacity: 0.16; stroke: #0072b2; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 109.786996 177.945759 
+L 186.727244 177.945759 
+L 186.727244 146.69192 
+L 109.786996 146.69192 
+z
+" clip-path="url(#pba4b0136f1)" style="fill: #009e73; opacity: 0.16; stroke: #009e73; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 15.614606 209.199598 
+Q 165.89123 209.199598 314.938016 209.199598 
+" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 310.138016 206.799598 
+L 314.938016 209.199598 
+L 310.138016 211.599598 
+" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 7.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #555555" x="314.960989" y="223.263826" transform="rotate(-0 314.960989 223.263826)">时间 -&gt;</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="138.639589" y="71.311696" transform="rotate(-0 138.639589 71.311696)">Posted 写 A：占用时间最长</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="116.198684" y="118.12558" transform="rotate(-0 116.198684 118.12558)">NP 读 B</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="148.25712" y="164.990714" transform="rotate(-0 148.25712 164.990714)">Cpl 返回</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #d55e00" x="162.683416" y="117.771137" transform="rotate(-0 162.683416 117.771137)">结束早于 P -&gt; 越过：写不堵读</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #d55e00" x="194.741853" y="164.684708" transform="rotate(-0 194.741853 164.684708)">结束早于 P -&gt; 越过：读不被写堵</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="13.611687" y="235.765362" transform="rotate(-0 13.611687 235.765362)">同类事务默认保序；Attr 中的 Relaxed Ordering 位可再放宽</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="167.492182" y="15.676563" transform="rotate(-0 167.492182 15.676563)">允许超越的两种情形（避免死锁）</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 361.513167 102.936545 
+L 470.511851 102.936545 
+L 470.511851 59.18117 
+L 361.513167 59.18117 
+z
+" clip-path="url(#p32999c51c4)" style="fill: #e69f00; opacity: 0.16; stroke: #e69f00; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 544.246255 102.936545 
+L 659.656625 102.936545 
+L 659.656625 59.18117 
+L 544.246255 59.18117 
+z
+" clip-path="url(#p32999c51c4)" style="fill: #0072b2; opacity: 0.16; stroke: #0072b2; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 470.511851 81.058857 
+Q 507.379053 81.058857 542.569204 81.058857 
+" clip-path="url(#p32999c51c4)" style="fill: none; stroke: #e69f00; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 537.769204 78.658857 
+L 542.569204 81.058857 
+L 537.769204 83.458857 
+z
+" clip-path="url(#p32999c51c4)" style="fill: #e69f00; stroke: #e69f00; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(404.312509 73.316748)">生产者</text>
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(381.2434 83.515248)">1 写数据（Posted）</text>
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(381.2434 94.163467)">2 写标志（Posted）</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(590.25144 73.225342)">消费者</text>
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(559.237299 83.633467)">1 读标志（Non-Posted）</text>
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(559.237299 94.125076)">2 读数据（Non-Posted）</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #e69f00" x="507.379053" y="77.117144" transform="rotate(-0 507.379053 77.117144)">数据先于标志可见</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(457.587818 159.67974)">有序性模型的目标：在不死锁、</text>
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(445.887818 168.569607)">不破坏同步语义的前提下尽量放宽顺序</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="512.187818" y="15.676563" transform="rotate(-0 512.187818 15.676563)">Producer-Consumer：保序保证标志可见时数据已就位</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pba4b0136f1">
+   <rect x="7.2" y="21.676563" width="320.584364" height="218.776875"/>
+  </clipPath>
+  <clipPath id="p32999c51c4">
+   <rect x="351.895636" y="21.676563" width="320.584364" height="218.776875"/>
+  </clipPath>
+ </defs>
+</svg>

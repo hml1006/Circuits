@@ -66,6 +66,19 @@ def run(modules: list, output_dir: Path | None) -> int:
     return 0
 
 
+def load_module(path: Path):
+    """只加载一个图示模块（多个章节并行整改时互不影响）。"""
+    name = f"kepu_fig_{path.stem}"
+    spec = importlib.util.spec_from_file_location(name, path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    if not hasattr(module, "build"):
+        raise AttributeError(f"{path} 缺少 build(output_dir=None)")
+    if not hasattr(module, "CHAPTERS"):
+        raise AttributeError(f"{path} 缺少 CHAPTERS")
+    return [module]
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="生成 kepu 章节 SVG 图示")
     group = parser.add_mutually_exclusive_group(required=True)
@@ -73,8 +86,11 @@ def main() -> int:
     group.add_argument("--part", help="只生成某一篇，例如 01")
     group.add_argument("--all", action="store_true", help="生成全部模块")
     group.add_argument("--smoke", action="store_true", help="烟测：3 张图输出到 /tmp/kepu-smoke")
+    group.add_argument("--module", help="只加载并运行这一个模块文件，例如 tools/kepu/figures/p01_1_2.py")
     args = parser.parse_args()
 
+    if args.module:
+        return run(load_module(Path(args.module)), None)
     modules = discover_modules()
     if not modules:
         print(f"{FIGURES_DIR} 下没有 p*.py 图示模块。", file=sys.stderr)

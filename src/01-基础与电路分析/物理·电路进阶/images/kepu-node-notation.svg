@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="675.682164pt" height="206.064pt" viewBox="0 0 675.682164 206.064" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 206.064 
+L 675.682164 206.064 
+L 675.682164 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 27.581907 114.788635 
+L 149.873346 114.788635 
+" clip-path="url(#p0875fee82c)" style="fill: none; stroke: #333333; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 88.727626 170.838878 
+L 88.727626 114.788635 
+" clip-path="url(#p0875fee82c)" style="fill: none; stroke: #333333; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <defs>
+     <path id="m33ed2e3f79" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #333333"/>
+    </defs>
+    <g clip-path="url(#p0875fee82c)">
+     <use xlink:href="#m33ed2e3f79" x="88.727626" y="114.788635" style="fill: #333333; stroke: #333333"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0072b2" x="88.727626" y="187.653951" transform="rotate(-0 88.727626 187.653951)">两条导线相连，是同一个节点</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="88.727626" y="45.095177" transform="rotate(-0 88.727626 45.095177)">T 形 + 实心点：相连</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_4">
+    <path d="M 276.695362 114.788635 
+L 398.986802 114.788635 
+" clip-path="url(#p23e01251dd)" style="fill: none; stroke: #333333; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 337.841082 170.838878 
+L 337.841082 68.929346 
+" clip-path="url(#p23e01251dd)" style="fill: none; stroke: #333333; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 374.566833 91.53535 
+Q 357.047906 102.627638 340.379128 113.181646 
+" style="fill: none; stroke: #d55e00; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 344.161148 112.799128 
+L 340.379128 113.181646 
+L 342.342326 109.926519 
+" style="fill: none; stroke: #d55e00; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #d55e00" x="343.955654" y="86.763514" transform="rotate(-0 343.955654 86.763514)">交叉处没有点：不相连</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #d55e00" x="337.841082" y="187.653951" transform="rotate(-0 337.841082 187.653951)">两条导线只是跨过对方</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="337.841082" y="45.095177" transform="rotate(-0 337.841082 45.095177)">十字交叉无点：不相连</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="line2d_6">
+    <path d="M 528.356557 96.954467 
+L 558.929417 96.954467 
+" clip-path="url(#p1ecc55b279)" style="fill: none; stroke: #333333; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 584.4068 145.361495 
+L 614.97966 145.361495 
+" clip-path="url(#p1ecc55b279)" style="fill: none; stroke: #333333; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_6">
+    <g id="patch_3">
+     <path d="M 578.889308 103.254467 
+L 600.115245 103.254467 
+Q 601.915245 103.254467 601.915245 101.454467 
+L 601.915245 92.454467 
+Q 601.915245 90.654467 600.115245 90.654467 
+L 578.889308 90.654467 
+Q 577.089308 90.654467 577.089308 92.454467 
+L 577.089308 101.454467 
+Q 577.089308 103.254467 578.889308 103.254467 
+z
+" style="fill: #eaf2f8; stroke: #0072b2; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0072b2" x="589.502276" y="99.652709" transform="rotate(-0 589.502276 99.652709)">VOUT</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_4">
+     <path d="M 634.939551 151.661495 
+L 656.165488 151.661495 
+Q 657.965488 151.661495 657.965488 149.861495 
+L 657.965488 140.861495 
+Q 657.965488 139.061495 656.165488 139.061495 
+L 634.939551 139.061495 
+Q 633.139551 139.061495 633.139551 140.861495 
+L 633.139551 149.861495 
+Q 633.139551 151.661495 634.939551 151.661495 
+z
+" style="fill: #eaf2f8; stroke: #0072b2; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0072b2" x="645.552519" y="148.059737" transform="rotate(-0 645.552519 148.059737)">VOUT</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0072b2" x="586.954538" y="187.653951" transform="rotate(-0 586.954538 187.653951)">没有画线，也是同一个节点</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="586.954538" y="45.095177" transform="rotate(-0 586.954538 45.095177)">同名网络标号：同一节点</text>
+   </g>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="337.841082" y="15.471875" transform="rotate(-0 337.841082 15.471875)">读原理图的三条规则：有点才连、无点不连、同名即连</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0875fee82c">
+   <rect x="7.2" y="51.095177" width="163.055253" height="147.768823"/>
+  </clipPath>
+  <clipPath id="p23e01251dd">
+   <rect x="256.313456" y="51.095177" width="163.055253" height="147.768823"/>
+  </clipPath>
+  <clipPath id="p1ecc55b279">
+   <rect x="505.426912" y="51.095177" width="163.055253" height="147.768823"/>
+  </clipPath>
+ </defs>
+</svg>

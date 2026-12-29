@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="679.68pt" height="218.6175pt" viewBox="0 0 679.68 218.6175" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 218.6175 
+L 679.68 218.6175 
+L 679.68 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 39.816 140.931268 
+L 300.744 140.931268 
+L 300.744 75.867054 
+L 39.816 75.867054 
+z
+" clip-path="url(#pab0f7dbf5d)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="170.28" y="96.608729" transform="rotate(-0 170.28 96.608729)">单级页表</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(127.638555 118.36164)">2^20 项 x 4 B = 4 MiB</text>
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(123.53 127.932441)">连续内存，必须整张分配</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(125.28 161.67668)">哪怕只用几页，也要为</text>
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(129.704062 171.872344)">整个 4 GiB 空间建表</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #d55e00" x="170.28" y="196.506951" transform="rotate(-0 170.28 196.506951)">占用：4 MiB</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="170.28" y="15.646875" transform="rotate(-0 170.28 15.646875)">单级页表：整张表常驻</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 378.936 86.711089 
+L 639.864 86.711089 
+L 639.864 54.178982 
+L 378.936 54.178982 
+z
+" clip-path="url(#pa82b112695)" style="fill: #fff4e0; stroke: #e69f00; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 362.628 151.775304 
+L 447.4296 151.775304 
+L 447.4296 119.243196 
+L 362.628 119.243196 
+z
+" clip-path="url(#pa82b112695)" style="fill: #e8f5ee; stroke: #009e73; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 405.0288 88.708605 
+Q 405.0288 102.975103 405.0288 116.123566 
+" clip-path="url(#pa82b112695)" style="fill: none; stroke: #999999; stroke-linecap: round"/>
+    <path d="M 407.8288 110.523566 
+L 405.0288 116.123566 
+L 402.2288 110.523566 
+z
+" clip-path="url(#pa82b112695)" style="fill: #999999; stroke: #999999; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 460.476 151.775304 
+L 545.2776 151.775304 
+L 545.2776 119.243196 
+L 460.476 119.243196 
+z
+" clip-path="url(#pa82b112695)" style="fill: #e8f5ee; stroke: #009e73; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 502.8768 88.708605 
+Q 502.8768 102.975103 502.8768 116.123566 
+" clip-path="url(#pa82b112695)" style="fill: none; stroke: #999999; stroke-linecap: round"/>
+    <path d="M 505.6768 110.523566 
+L 502.8768 116.123566 
+L 500.0768 110.523566 
+z
+" clip-path="url(#pa82b112695)" style="fill: #999999; stroke: #999999; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 558.324 151.775304 
+L 656.172 151.775304 
+L 656.172 119.243196 
+L 558.324 119.243196 
+z
+" clip-path="url(#pa82b112695)" style="fill: #f2f2f2; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #999999; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="509.4" y="73.345251" transform="rotate(-0 509.4 73.345251)">一级页表 1024 项 = 4 KiB（常驻）</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(385.90712 133.516896)">二级表 #0</text>
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(394.925753 142.780568)">4 KiB</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(483.75512 133.516896)">二级表 #1</text>
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(492.773753 142.780568)">4 KiB</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(583.25425 133.543937)">其余 1022 项</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(575.248 142.443)">不分配，不占内存</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #009e73" x="509.4" y="178.885393" transform="rotate(-0 509.4 178.885393)">占用：4 KiB + 2 x 4 KiB = 12 KiB</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #555555" x="509.4" y="200.573464" transform="rotate(-0 509.4 200.573464)">代价：多走一级页表，靠 TLB 与 page walk cache 补偿</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="509.4" y="15.646875" transform="rotate(-0 509.4 15.646875)">两级页表：只保留用到的子树</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pab0f7dbf5d">
+   <rect x="7.2" y="21.646875" width="326.16" height="189.770625"/>
+  </clipPath>
+  <clipPath id="pa82b112695">
+   <rect x="346.32" y="21.646875" width="326.16" height="189.770625"/>
+  </clipPath>
+ </defs>
+</svg>

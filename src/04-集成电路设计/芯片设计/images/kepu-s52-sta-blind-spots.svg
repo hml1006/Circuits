@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="463.68pt" height="319.433125pt" viewBox="0 0 463.68 319.433125" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 319.433125 
+L 463.68 319.433125 
+L 463.68 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 27.4176 300.887837 
+L 436.2624 300.887837 
+Q 443.0016 300.887837 443.0016 294.080664 
+L 443.0016 42.215269 
+Q 443.0016 35.408096 436.2624 35.408096 
+L 27.4176 35.408096 
+Q 20.6784 35.408096 20.6784 42.215269 
+L 20.6784 294.080664 
+Q 20.6784 300.887837 27.4176 300.887837 
+L 27.4176 300.887837 
+z
+" clip-path="url(#p1127f5d187)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #888888; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 180.1728 239.623281 
+C 203.407138 239.623281 225.692985 230.299074 242.122142 213.704209 
+C 258.5513 197.109344 267.7824 174.598718 267.7824 151.130034 
+C 267.7824 127.661351 258.5513 105.150724 242.122142 88.555859 
+C 225.692985 71.960994 203.407138 62.636787 180.1728 62.636787 
+C 156.938462 62.636787 134.652615 71.960994 118.223458 88.555859 
+C 101.7943 105.150724 92.5632 127.661351 92.5632 151.130034 
+C 92.5632 174.598718 101.7943 197.109344 118.223458 213.704209 
+C 134.652615 230.299074 156.938462 239.623281 180.1728 239.623281 
+z
+" clip-path="url(#p1127f5d187)" style="fill: #0072b2; opacity: 0.13; stroke: #0072b2; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 283.5072 239.623281 
+C 306.741538 239.623281 329.027385 230.299074 345.456542 213.704209 
+C 361.8857 197.109344 371.1168 174.598718 371.1168 151.130034 
+C 371.1168 127.661351 361.8857 105.150724 345.456542 88.555859 
+C 329.027385 71.960994 306.741538 62.636787 283.5072 62.636787 
+C 260.272862 62.636787 237.987015 71.960994 221.557858 88.555859 
+C 205.1287 105.150724 195.8976 127.661351 195.8976 151.130034 
+C 195.8976 174.598718 205.1287 197.109344 221.557858 213.704209 
+C 237.987015 230.299074 260.272862 239.623281 283.5072 239.623281 
+z
+" clip-path="url(#p1127f5d187)" style="fill: #e69f00; opacity: 0.15; stroke: #e69f00; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #555555" x="31.9104" y="48.114818" transform="rotate(-0 31.9104 48.114818)">全部时序路径</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #0072b2" transform="translate(115.823225 94.813589)">STA 报告实际</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #0072b2" transform="translate(119.7376 103.696401)">检查的路径</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #b36b00" transform="translate(307.9424 94.606089)">真正需要</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #b36b00" transform="translate(295.9424 103.707651)">满足时序的路径</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #0072b2" transform="translate(132.7232 149.110347)">有报告但</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #0072b2" transform="translate(128.7232 158.196909)">约束不真实</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #1b6b3a" transform="translate(219.54 148.952229)">已证明</text>
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #1b6b3a" transform="translate(215.44 158.281331)">满足时序</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_5">
+     <path d="M 288.355631 166.387413 
+L 350.543569 166.387413 
+Q 352.493569 166.387413 352.493569 164.437413 
+L 352.493569 137.822655 
+Q 352.493569 135.872655 350.543569 135.872655 
+L 288.355631 135.872655 
+Q 286.405631 135.872655 286.405631 137.822655 
+L 286.405631 164.437413 
+Q 286.405631 166.387413 288.355631 166.387413 
+z
+" style="fill: #fdecea; stroke: #d55e00; stroke-width: 0.9; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #d55e00" transform="translate(303.8496 144.876171)">报告盲区</text>
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #d55e00" transform="translate(299.9496 153.590538)">未约束端点</text>
+    <text style="font-size: 7.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #d55e00" transform="translate(288.355631 162.525499)">被 false path 掩盖</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="36.4032" y="269.12103" transform="rotate(-0 36.4032 269.12103)">左圈 = 工具真的逐条验算过的路径；右圈 = 协议上必须满足时序的路径。</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="36.4032" y="287.273491" transform="rotate(-0 36.4032 287.273491)">修复：清零未约束端点，逐条证明 false path / multicycle 例外的范围。</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="231.84" y="15.79375" transform="rotate(-0 231.84 15.79375)">时序路径集合：报告之外的部分才是盲区</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1127f5d187">
+   <rect x="7.2" y="21.79375" width="449.28" height="290.439375"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="506.88pt" height="262.109688pt" viewBox="0 0 506.88 262.109688" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 262.109688 
+L 506.88 262.109688 
+L 506.88 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 17.753143 233.044082 
+L 489.126857 233.044082 
+L 489.126857 127.360322 
+L 17.753143 127.360322 
+z
+" clip-path="url(#p9b1154761e)" style="fill: #f0f0f0; stroke: #888888; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 42.377143 174.735801 
+L 154.944 174.735801 
+L 154.944 127.360322 
+L 42.377143 127.360322 
+z
+" clip-path="url(#p9b1154761e)" style="fill: #e8f5ee; stroke: #009e73; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 190.121143 174.735801 
+L 221.780571 174.735801 
+L 221.780571 127.360322 
+L 190.121143 127.360322 
+z
+" clip-path="url(#p9b1154761e)" style="fill: #fbe9e1; stroke: #d55e00; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 351.936 174.735801 
+L 443.396571 174.735801 
+L 443.396571 127.360322 
+L 351.936 127.360322 
+z
+" clip-path="url(#p9b1154761e)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 285.099429 149.225928 
+" clip-path="url(#p9b1154761e)" style="fill: none; stroke: #d55e00; stroke-width: 1.6; stroke-linecap: square"/>
+    <defs>
+     <path id="mf406be0535" d="M -4 4 
+L 4 -4 
+M -4 -4 
+L 4 4 
+" style="stroke: #d55e00; stroke-width: 1.8"/>
+    </defs>
+    <g clip-path="url(#p9b1154761e)">
+     <use xlink:href="#mf406be0535" x="285.099429" y="149.225928" style="fill: #d55e00; stroke: #d55e00; stroke-width: 1.8"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #555555" x="253.44" y="222.111279" transform="rotate(-0 253.44 222.111279)">P 型衬底：ESD 大电流注入大量少子（空穴）</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(81.281759 148.989077)">ESD 器件</text>
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(73.143603 158.143765)">（GGNMOS）</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #d55e00" transform="translate(230.574857 108.903896)">P+ 保护环</text>
+    <text style="font-size: 8.2px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #d55e00" transform="translate(230.574857 118.249653)">宽 ≥ 3 μm</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="397.666286" y="153.767397" transform="rotate(-0 397.666286 153.767397)">敏感核心电路</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #e69f00" x="154.944" y="101.850449" transform="rotate(-0 154.944 101.850449)">少子被保护环吸走</text>
+   </g>
+   <g id="text_6">
+    <!-- $S_{ESD-core}\geq10\ \mu$m，残余载流子衰减掉 -->
+    <g style="fill: #d55e00" transform="translate(217.577143 185.668604)">
+     <text>
+      <tspan x="0" y="-0.203125" style="font-style: oblique; font-size: 8px; font-family: 'DejaVu Sans'; fill: #d55e00">S</tspan>
+      <tspan x="58.426537" y="-0.203125" style="font-style: oblique; font-size: 8px; font-family: 'DejaVu Sans'; fill: #d55e00">μ</tspan>
+      <tspan x="5.078125" y="0.996871" style="font-style: oblique; font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #d55e00">E</tspan>
+      <tspan x="8.616406" y="0.996871" style="font-style: oblique; font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #d55e00">S</tspan>
+      <tspan x="12.171094" y="0.996871" style="font-style: oblique; font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #d55e00">D</tspan>
+      <tspan x="23.357422" y="0.996871" style="font-style: oblique; font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #d55e00">c</tspan>
+      <tspan x="26.436328" y="0.996871" style="font-style: oblique; font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #d55e00">o</tspan>
+      <tspan x="29.8625" y="0.996871" style="font-style: oblique; font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #d55e00">r</tspan>
+      <tspan x="32.164844" y="0.996871" style="font-style: oblique; font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #d55e00">e</tspan>
+      <tspan x="17.574219" y="0.996871" style="font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #d55e00">−</tspan>
+      <tspan x="37.3875" y="-0.203125" style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #d55e00">≥</tspan>
+      <tspan x="45.649219" y="-0.203125" style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #d55e00">1</tspan>
+      <tspan x="50.739063" y="-0.203125" style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #d55e00">0</tspan>
+      <tspan x="63.51638" y="-0.203125" style="font-weight: 500; font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #d55e00">m</tspan>
+      <tspan x="70.071068" y="-0.203125" style="font-weight: 500; font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #d55e00">，</tspan>
+      <tspan x="78.071068" y="-0.203125" style="font-weight: 500; font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #d55e00">残</tspan>
+      <tspan x="86.071068" y="-0.203125" style="font-weight: 500; font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #d55e00">余</tspan>
+      <tspan x="94.071068" y="-0.203125" style="font-weight: 500; font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #d55e00">载</tspan>
+      <tspan x="102.071068" y="-0.203125" style="font-weight: 500; font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #d55e00">流</tspan>
+      <tspan x="110.071068" y="-0.203125" style="font-weight: 500; font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #d55e00">子</tspan>
+      <tspan x="118.071068" y="-0.203125" style="font-weight: 500; font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #d55e00">衰</tspan>
+      <tspan x="126.071068" y="-0.203125" style="font-weight: 500; font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #d55e00">减</tspan>
+      <tspan x="134.071068" y="-0.203125" style="font-weight: 500; font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #d55e00">掉</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="21.270857" y="45.364302" transform="rotate(-0 21.270857 45.364302)">多子环（如 N+ 环在 N 阱中）收多子，少子环（P+ 环）收少子；</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="21.270857" y="67.229907" transform="rotate(-0 21.270857 67.229907)">双重保护环效果最好，防止载流子窜到邻近电路触发闩锁。</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="253.44" y="15.676563" transform="rotate(-0 253.44 15.676563)">保护环：把 ESD 注入的载流子就地收走</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 154.944 149.225928 
+Q 171.653143 156.514463 187.132546 163.266585 
+" style="fill: none; stroke: #e69f00; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 183.692458 159.147629 
+L 187.132546 163.266585 
+L 181.773328 163.547281 
+z
+" style="fill: #e69f00; stroke: #e69f00; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 154.944 149.225928 
+Q 171.653143 149.225928 187.020645 149.225928 
+" style="fill: none; stroke: #e69f00; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 182.220645 146.825928 
+L 187.020645 149.225928 
+L 182.220645 151.625928 
+z
+" style="fill: #e69f00; stroke: #e69f00; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 154.944 149.225928 
+Q 171.653143 141.937393 187.132546 135.185271 
+" style="fill: none; stroke: #e69f00; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 181.773328 134.904575 
+L 187.132546 135.185271 
+L 183.692458 139.304227 
+z
+" style="fill: #e69f00; stroke: #e69f00; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 225.298286 149.225928 
+Q 286.858286 149.225928 347.076645 149.225928 
+" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #d55e00; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 342.276645 146.825928 
+L 347.076645 149.225928 
+L 342.276645 151.625928 
+z
+" style="fill: #d55e00; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #d55e00; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9b1154761e">
+   <rect x="7.2" y="21.676563" width="492.48" height="233.233125"/>
+  </clipPath>
+ </defs>
+</svg>

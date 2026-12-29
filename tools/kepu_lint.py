@@ -206,16 +206,20 @@ def chapter_sort_key(rel_path: str) -> Tuple[int, str, Tuple[int, ...], str]:
 
 
 def build_target_list() -> List[str]:
+    """公式密集章清单。分类以 HEAD 版本（第一轮整改完成时）的公式计数为准，
+    避免第二轮新增的白话/图注里的行内公式把“其余章”误划进公式密集清单。"""
     selected: List[str] = []
 
     for path in sorted(SRC_DIR.rglob("*.md")):
         rel_path = path.relative_to(ROOT).as_posix()
         if rel_path in SKIP_PATHS:
             continue
-        try:
-            text = path.read_text(encoding="utf-8")
-        except OSError:
-            continue
+        text = git_head_text(rel_path)
+        if text is None:
+            try:
+                text = path.read_text(encoding="utf-8")
+            except OSError:
+                continue
         display_count, inline_count = count_math(text)
         if display_count >= DISPLAY_THRESHOLD or inline_count >= INLINE_THRESHOLD:
             selected.append(rel_path)
@@ -584,18 +588,262 @@ def format_report(
     failed = 0
     for rel_path in chapters:
         number = chapter_number_from_filename(Path(rel_path).name) or "?"
-        failures = checker(rel_path)
+        problems = checker(rel_path)
+        failures = [p for p in problems if not p.startswith("WARN ")]
+        warnings = [p for p in problems if p.startswith("WARN ")]
         if failures:
             failed += 1
-            lines.append("FAIL %s %s :: %s" % (number, rel_path, "；".join(failures)))
+            lines.append("FAIL %s %s :: %s" % (number, rel_path, "；".join(failures + warnings)))
         else:
             passed += 1
-            lines.append("PASS %s %s :: 全部检查通过" % (number, rel_path))
+            lines.append("PASS %s %s :: %s" % (number, rel_path, "；".join(warnings) if warnings else "全部检查通过"))
     lines.append("")
     lines.append(
         "汇总：共 %d 章，PASS %d，FAIL %d" % (passed + failed, passed, failed)
     )
     return "\n".join(lines) + "\n", passed, failed
+
+
+# ---------------------------------------------------------------------------
+# 图解 / 公式通俗化检查（第二轮整改）
+# ---------------------------------------------------------------------------
+
+H3_RE = re.compile(r"^###(?!#)\s+(.*)$")
+DISPLAY_BLOCK_RE = re.compile(r"\$\$.*?\$\$", re.S)
+KEPU_REF_RE = re.compile(r"!\[[^\]]*\]\(([^)]*kepu-[^)\s\"']+\.svg)\)")
+PLAIN_MARK_RE = re.compile("一句话直觉|生活类比|白话翻译|变形说明|打个比方")
+NON_CONTENT_RE = re.compile(
+    r"^(\d+(\.\d+)*\.?\s*)?(引言|概述|小结|总结|常见误区|用一句话说清本章|自测清单|本章直觉导读|参考文献|扩展阅读|延伸阅读|思考题|习题|练习)"
+)
+EXAMPLE_RE = re.compile(r"^(算一遍|走一遍)")
+MIN_FIG_SECTIONS = 4
+FIG_RATIO_TARGET = 0.6
+PLAIN_PASS = 0.8
+PLAIN_FAIL = 0.5
+MAX_NEW_RATIO = 0.4
+
+
+def h3_sections(masked_text: str) -> List[Tuple[str, str, int]]:
+    """按 H2 与 H3 切分，返回 (标题, 正文, 级别) 列表；H4 及以下归入所在 H3。"""
+    sections: List[Tuple[str, str, int]] = []
+    title: Optional[str] = None
+    level = 2
+    body: List[str] = []
+
+    def flush() -> None:
+        nonlocal title, body
+        if title is not None:
+            sections.append((title, "\n".join(body), level))
+        title = None
+        body = []
+
+    for line in masked_text.splitlines():
+        m2 = H2_RE.match(line)
+        m3 = H3_RE.match(line)
+        if m2 or m3:
+            flush()
+            level = 2 if m2 else 3
+            title = (m2 or m3).group(1).strip()  # type: ignore[union-attr]
+            continue
+        if title is None:
+            continue
+        if H1_RE.match(line):
+            flush()
+            continue
+        body.append(line)
+    flush()
+    return sections
+
+
+def is_content_section(title: str) -> bool:
+    return NON_CONTENT_RE.match(title.strip()) is None
+
+
+def display_blocks(text: str) -> List[str]:
+    """围栏代码块之外的全部独立公式块原文（用于与 HEAD 逐块比对）。"""
+    return [m.group(0) for m in DISPLAY_BLOCK_RE.finditer(mask_fenced_code(text))]
+
+
+def svg_problems(path: Path) -> List[str]:
+    """SVG 必须可解析、无时间戳、无脚本。"""
+    import xml.etree.ElementTree as ET
+
+    problems: List[str] = []
+    try:
+        raw = path.read_bytes()
+        ET.fromstring(raw)
+    except ET.ParseError as exc:
+        return ["不是合法 XML（%s）" % exc]
+    text = raw.decode("utf-8", errors="replace")
+    if "dc:date" in text:
+        problems.append("含时间戳 dc:date")
+    if "<script" in text:
+        problems.append("含 <script>")
+    return problems
+
+
+def line_ratio_problem(rel_path: str) -> Optional[str]:
+    """单章新增行占比不得超过 MAX_NEW_RATIO。"""
+    head = git_head_text(rel_path)
+    if head is None:
+        return None
+    work_lines = (ROOT / rel_path).read_text(encoding="utf-8").count("\n")
+    head_lines = head.count("\n")
+    if head_lines <= 0:
+        return None
+    ratio = (work_lines - head_lines) / head_lines
+    if ratio > MAX_NEW_RATIO:
+        return "新增行占比 %.0f%%，超过 %d%% 上限" % (ratio * 100, MAX_NEW_RATIO * 100)
+    return None
+
+
+def math_problem(rel_path: str) -> Optional[str]:
+    """原有独立公式块必须与 HEAD 逐块一致。"""
+    head = git_head_text(rel_path)
+    if head is None:
+        return None
+    old = display_blocks(head)
+    new = display_blocks((ROOT / rel_path).read_text(encoding="utf-8"))
+    if old != new:
+        return "独立公式块与 HEAD 不一致（HEAD %d 块，当前 %d 块）" % (len(old), len(new))
+    return None
+
+
+def section_stats(rel_path: str) -> dict:
+    path = ROOT / rel_path
+    text = path.read_text(encoding="utf-8")
+    masked = mask_fenced_code(text)
+    sections = h3_sections(masked)
+    content = [(t, b) for t, b, _ in sections if is_content_section(t)]
+    fig_sections = sum(1 for _, b, _ in sections if IMAGE_RE.search(b))
+    content_total = len(content)
+    content_with_fig = sum(1 for _, b in content if IMAGE_RE.search(b))
+    return {
+        "sections": sections,
+        "content_total": content_total,
+        "content_with_fig": content_with_fig,
+        "fig_sections": fig_sections,
+    }
+
+
+def check_chapter_figs(rel_path: str) -> List[str]:
+    """图解覆盖率检查；返回失败原因（空列表表示 PASS），警告以“WARN”开头。"""
+    path = ROOT / rel_path
+    if not path.is_file():
+        return ["文件不存在"]
+    text = path.read_text(encoding="utf-8")
+    masked = mask_fenced_code(text)
+    failures: List[str] = []
+    stats = section_stats(rel_path)
+    sections = stats["sections"]
+
+    if stats["fig_sections"] < MIN_FIG_SECTIONS:
+        failures.append("有图小节仅 %d 个，需 >= %d" % (stats["fig_sections"], MIN_FIG_SECTIONS))
+    if stats["content_total"] and stats["content_with_fig"] / stats["content_total"] < FIG_RATIO_TARGET:
+        failures.append(
+            "WARN 正文有图小节 %d/%d（%.0f%%），未达 %.0f%% 目标"
+            % (stats["content_with_fig"], stats["content_total"],
+               100 * stats["content_with_fig"] / stats["content_total"], 100 * FIG_RATIO_TARGET)
+        )
+    for title, body, _ in sections:
+        if EXAMPLE_RE.match(title) and not IMAGE_RE.search(body):
+            failures.append("算例小节“%s”没有配图" % title)
+
+    for target in KEPU_REF_RE.findall(masked):
+        resolved = resolve_image_path(path, target)
+        if not resolved.is_file():
+            failures.append("kepu 图片不存在：%s" % target)
+            continue
+        problems = svg_problems(resolved)
+        if problems:
+            failures.append("%s：%s" % (target, "、".join(problems)))
+
+    for problem in (line_ratio_problem(rel_path), math_problem(rel_path)):
+        if problem:
+            failures.append(problem)
+    return failures
+
+
+def formula_bridge_counts(body: str) -> Tuple[int, int]:
+    """统计一个小节正文内的公式总数与有通俗铺垫的公式数。
+
+    每段公式之间的文字只归一个公式：紧随公式之后的解释归前一个公式，以“一句话直觉”
+    开头的段落归后一个公式；节首归第一个公式，节尾归最后一个公式。表格行内的公式不计。
+    """
+    matches = [m for m in DISPLAY_BLOCK_RE.finditer(body)
+               if not body[body.rfind("\n", 0, m.start()) + 1:m.start()].lstrip().startswith("|")]
+    if not matches:
+        return 0, 0
+    segs = []
+    prev_end = 0
+    for m in matches:
+        segs.append(body[prev_end:m.start()])
+        prev_end = m.end()
+    segs.append(body[prev_end:])
+    owners = [0] * len(matches)
+    owners[0] += 1 if PLAIN_MARK_RE.search(segs[0]) else 0
+    for k in range(1, len(matches)):
+        seg = segs[k]
+        head = seg.lstrip()
+        if head.startswith("> **一句话直觉") or head.startswith("**一句话直觉"):
+            owners[k] += 1 if PLAIN_MARK_RE.search(seg) else 0
+        else:
+            owners[k - 1] += 1 if PLAIN_MARK_RE.search(seg) else 0
+    owners[-1] += 1 if PLAIN_MARK_RE.search(segs[-1]) else 0
+    return len(matches), sum(1 for o in owners if o)
+
+
+def check_chapter_plain(rel_path: str) -> List[str]:
+    """公式通俗化检查：每个公式前后有通俗铺垫；类比必须写明边界。"""
+    path = ROOT / rel_path
+    if not path.is_file():
+        return ["文件不存在"]
+    text = path.read_text(encoding="utf-8")
+    masked = mask_fenced_code(text)
+    failures: List[str] = []
+    bridged_total = 0
+    formula_total = 0
+
+    for title, body, _ in h3_sections(masked):
+        # 表格行里的公式（变换对表等）不单独计数。
+        matches = [m for m in DISPLAY_BLOCK_RE.finditer(body)
+                   if not body[body.rfind("\n", 0, m.start()) + 1:m.start()].lstrip().startswith("|")]
+        if len(matches) < 3:
+            continue
+        total, bridged = formula_bridge_counts(body)
+        formula_total += total
+        bridged_total += bridged
+        ratio = bridged / total
+        if ratio < PLAIN_FAIL:
+            failures.append("“%s”%d 个公式仅 %d 个有通俗铺垫（%.0f%%），需 >= %.0f%%"
+                            % (title, total, bridged, 100 * ratio, 100 * PLAIN_PASS))
+        elif ratio < PLAIN_PASS:
+            failures.append("WARN “%s”通俗铺垫 %.0f%%，未达 %.0f%%" % (title, 100 * ratio, 100 * PLAIN_PASS))
+
+    lines = masked.splitlines()
+    for i, line in enumerate(lines):
+        if "打个比方" in line and not any("边界" in l for l in lines[i:i + 3]):
+            failures.append("第 %d 行“打个比方”未写明类比边界" % (i + 1))
+    for problem in (line_ratio_problem(rel_path), math_problem(rel_path)):
+        if problem:
+            failures.append(problem)
+    return failures
+
+
+def chapter_matches(rel_path: str, chapter: str) -> bool:
+    name = Path(rel_path).name
+    return chapter_number_from_filename(name) == chapter or name.startswith(chapter + "-")
+
+
+def all_chapters() -> List[str]:
+    excluded = SKIP_PATHS | REFERENCE_PAGES
+    selected: List[str] = []
+    for path in sorted(SRC_DIR.rglob("*.md")):
+        rel_path = path.relative_to(ROOT).as_posix()
+        if rel_path in excluded:
+            continue
+        selected.append(rel_path)
+    return sorted(selected, key=chapter_sort_key)
 
 
 def main(argv: Optional[List[str]] = None) -> int:
@@ -622,9 +870,24 @@ def main(argv: Optional[List[str]] = None) -> int:
         action="store_true",
         help="按自适应规则检查 94 章之外的正文章节",
     )
+    mode.add_argument(
+        "--check-figs",
+        action="store_true",
+        help="检查图解覆盖率、算例配图、SVG 合法性、新增占比与公式块完整性",
+    )
+    mode.add_argument(
+        "--check-plain",
+        action="store_true",
+        help="检查公式通俗铺垫覆盖率与类比边界",
+    )
+    parser.add_argument(
+        "--chapter", metavar="NUM",
+        help="只检查指定章节（如 1.1 或 4.29.1），可与任意检查模式搭配",
+    )
     args = parser.parse_args(argv)
 
-    if not args.list and not args.check and not args.list_rest and not args.check_rest and not args.report:
+    if not args.list and not args.check and not args.list_rest and not args.check_rest \
+            and not args.check_figs and not args.check_plain and not args.report:
         parser.print_help()
         return 2
 
@@ -638,12 +901,21 @@ def main(argv: Optional[List[str]] = None) -> int:
             print(rel_path)
         return 0
 
-    if args.check_rest:
+    if args.check_figs or args.check_plain:
+        chapters = all_chapters()
+        checker = check_chapter_figs if args.check_figs else check_chapter_plain
+    elif args.check_rest:
         chapters = build_rest_list()
         checker = check_chapter_rest
     else:
         chapters = build_target_list()
         checker = check_chapter
+
+    if args.chapter:
+        chapters = [c for c in chapters if chapter_matches(c, args.chapter)]
+        if not chapters:
+            sys.stderr.write("没有匹配章节 %s\n" % args.chapter)
+            return 2
 
     report, _passed, failed = format_report(chapters, checker)
     sys.stdout.write(report)

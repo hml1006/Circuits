@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="593.28pt" height="218.676875pt" viewBox="0 0 593.28 218.676875" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 218.676875 
+L 593.28 218.676875 
+L 593.28 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 175.774457 65.311971 
+Q 190.314787 65.311971 203.289869 65.311971 
+" clip-path="url(#pd9e7df9459)" style="fill: none; stroke: #0072b2; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 197.689869 62.511971 
+L 203.289869 65.311971 
+L 197.689869 68.111971 
+z
+" clip-path="url(#pd9e7df9459)" style="fill: #0072b2; stroke: #0072b2; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 388.424253 65.311971 
+Q 402.964583 65.311971 415.939665 65.311971 
+" clip-path="url(#pd9e7df9459)" style="fill: none; stroke: #0072b2; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 410.339665 62.511971 
+L 415.939665 65.311971 
+L 410.339665 68.111971 
+z
+" clip-path="url(#pd9e7df9459)" style="fill: #0072b2; stroke: #0072b2; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 24.920816 94.544952 
+L 172.594286 94.544952 
+L 172.594286 36.07899 
+L 24.920816 36.07899 
+z
+" clip-path="url(#pd9e7df9459)" style="fill: #fff4e0; stroke: #e69f00; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 208.035918 94.544952 
+L 385.244082 94.544952 
+L 385.244082 36.07899 
+L 208.035918 36.07899 
+z
+" clip-path="url(#pd9e7df9459)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 420.685714 94.544952 
+L 568.359184 94.544952 
+L 568.359184 36.07899 
+L 420.685714 36.07899 
+z
+" clip-path="url(#pd9e7df9459)" style="fill: #e8f5ee; stroke: #009e73; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(82.378801 58.991659)">spin_lock</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(58.245051 67.710409)">__atomic_test_and_set</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(80.693801 76.429159)">(ACQUIRE)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(283.14 62.90412)">临界区</text>
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(265.14 73.143377)">读改写共享数据</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(473.831199 58.991659)">spin_unlock</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(468.314949 67.710409)">__atomic_clear</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; fill: #222222" transform="translate(476.217449 76.429159)">(RELEASE)</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 210.034161 111.597524 
+Q 296.637899 111.597524 381.676389 111.597524 
+" style="fill: none; stroke: #009e73; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 376.876389 109.197524 
+L 381.676389 111.597524 
+L 376.876389 113.997524 
+" style="fill: none; stroke: #009e73; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #009e73" x="296.64" y="131.086178" transform="rotate(-0 296.64 131.086178)">acquire：之后的访存不能越过加锁</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #009e73" x="296.64" y="148.13875" transform="rotate(-0 296.64 148.13875)">release：之前的访存不能越过解锁</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="24.920816" y="184.679976" transform="rotate(-0 24.920816 184.679976)">x86_64：LOCK 前缀 / acquire 用普通 load（TSO 已足够）</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #333333" x="24.920816" y="201.732548" transform="rotate(-0 24.920816 201.732548)">AArch64：ldaxr 加锁 / stlr 解锁</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="296.64" y="15.4625" transform="rotate(-0 296.64 15.4625)">自旋锁：加锁用 acquire，解锁用 release</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd9e7df9459">
+   <rect x="7.2" y="21.4625" width="578.88" height="190.014375"/>
+  </clipPath>
+ </defs>
+</svg>

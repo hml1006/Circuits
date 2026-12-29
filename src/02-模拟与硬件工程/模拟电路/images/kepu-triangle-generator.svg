@@ -1,0 +1,768 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="558.325703pt" height="284.734844pt" viewBox="0 0 558.325703 284.734844" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 284.734844 
+L 558.325703 284.734844 
+L 558.325703 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 10.201209 99.439167 
+L 66.473869 99.439167 
+L 66.473869 40.303167 
+L 10.201209 40.303167 
+z
+" clip-path="url(#p9ae43a3871)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 95.360502 99.439167 
+L 149.757407 99.439167 
+L 149.757407 40.303167 
+L 95.360502 40.303167 
+z
+" clip-path="url(#p9ae43a3871)" style="fill: #eaf2f8; stroke: #0072b2; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(16.337539 67.719635)">滞回比较器</text>
+    <!-- 阈值 $\pm V_T$ -->
+    <g transform="translate(19.505539 77.487979)">
+     <text>
+      <tspan x="0" y="-0.8125" style="font-weight: 500; font-size: 8.8px; font-family: 'WenQuanYi Zen Hei'">阈</tspan>
+      <tspan x="8.796875" y="-0.8125" style="font-weight: 500; font-size: 8.8px; font-family: 'WenQuanYi Zen Hei'">值</tspan>
+      <tspan x="17.59375" y="-0.8125" style="font-weight: 500; font-size: 8.8px; font-family: 'WenQuanYi Zen Hei'"> </tspan>
+      <tspan x="20.231094" y="-0.8125" style="font-size: 8.8px; font-family: 'DejaVu Sans'">±</tspan>
+      <tspan x="27.601913" y="-0.8125" style="font-style: oblique; font-size: 8.8px; font-family: 'DejaVu Sans'">V</tspan>
+      <tspan x="33.619705" y="0.507496" style="font-style: oblique; font-size: 6.16px; font-family: 'DejaVu Sans'">T</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(109.358954 67.744557)">积分器</text>
+    <!-- $R$、$C$ -->
+    <g transform="translate(111.998954 77.335182)">
+     <text>
+      <tspan x="0" y="-0.46875" style="font-style: oblique; font-size: 8.8px; font-family: 'DejaVu Sans'">R</tspan>
+      <tspan x="14.909164" y="-0.46875" style="font-style: oblique; font-size: 8.8px; font-family: 'DejaVu Sans'">C</tspan>
+      <tspan x="6.112289" y="-0.46875" style="font-weight: 500; font-size: 8.8px; font-family: 'WenQuanYi Zen Hei'">、</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- $v_O$ 方波 -->
+    <g style="fill: #0072b2" transform="translate(66.84961 57.551167)">
+     <text>
+      <tspan x="0" y="-0.1875" style="font-style: oblique; font-size: 8px; font-family: 'DejaVu Sans'; fill: #0072b2">v</tspan>
+      <tspan x="4.734375" y="1.012496" style="font-style: oblique; font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #0072b2">O</tspan>
+      <tspan x="9.360937" y="-0.1875" style="font-weight: 500; font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #0072b2"> </tspan>
+      <tspan x="11.759375" y="-0.1875" style="font-weight: 500; font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #0072b2">方</tspan>
+      <tspan x="19.759375" y="-0.1875" style="font-weight: 500; font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #0072b2">波</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif" transform="translate(185.396758 67.878813)">三角波</text>
+    <!-- $v_C$ -->
+    <g transform="translate(185.396758 77.142485)">
+     <text>
+      <tspan x="0" y="-0.34375" style="font-style: oblique; font-size: 8.5px; font-family: 'DejaVu Sans'">v</tspan>
+      <tspan x="5.030273" y="0.931246" style="font-style: oblique; font-size: 5.95px; font-family: 'DejaVu Sans'">C</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #d55e00" x="100.987768" y="162.681833" transform="rotate(-0 100.987768 162.681833)">反馈：三角波到阈值就翻转</text>
+   </g>
+   <g id="text_6">
+    <!-- 比较器输出 $\pm V_{sat}$， -->
+    <g style="fill: #333333" transform="translate(60.218257 213.176842)">
+     <text>
+      <tspan x="0" y="-0.171875" style="font-weight: 500; font-size: 8.3px; font-family: 'WenQuanYi Zen Hei'; fill: #333333">比</tspan>
+      <tspan x="8.296875" y="-0.171875" style="font-weight: 500; font-size: 8.3px; font-family: 'WenQuanYi Zen Hei'; fill: #333333">较</tspan>
+      <tspan x="16.59375" y="-0.171875" style="font-weight: 500; font-size: 8.3px; font-family: 'WenQuanYi Zen Hei'; fill: #333333">器</tspan>
+      <tspan x="24.890625" y="-0.171875" style="font-weight: 500; font-size: 8.3px; font-family: 'WenQuanYi Zen Hei'; fill: #333333">输</tspan>
+      <tspan x="33.1875" y="-0.171875" style="font-weight: 500; font-size: 8.3px; font-family: 'WenQuanYi Zen Hei'; fill: #333333">出</tspan>
+      <tspan x="41.484375" y="-0.171875" style="font-weight: 500; font-size: 8.3px; font-family: 'WenQuanYi Zen Hei'; fill: #333333"> </tspan>
+      <tspan x="65.688429" y="-0.171875" style="font-weight: 500; font-size: 8.3px; font-family: 'WenQuanYi Zen Hei'; fill: #333333">，</tspan>
+      <tspan x="43.971817" y="-0.171875" style="font-size: 8.3px; font-family: 'DejaVu Sans'; fill: #333333">±</tspan>
+      <tspan x="50.923691" y="-0.171875" style="font-style: oblique; font-size: 8.3px; font-family: 'DejaVu Sans'; fill: #333333">V</tspan>
+      <tspan x="56.599442" y="1.073121" style="font-style: oblique; font-size: 5.81px; font-family: 'DejaVu Sans'; fill: #333333">s</tspan>
+      <tspan x="59.625294" y="1.073121" style="font-style: oblique; font-size: 5.81px; font-family: 'DejaVu Sans'; fill: #333333">a</tspan>
+      <tspan x="63.184286" y="1.073121" style="font-style: oblique; font-size: 5.81px; font-family: 'DejaVu Sans'; fill: #333333">t</tspan>
+     </text>
+    </g>
+    <!-- 三角波斜率 $\pm V_{sat}/(RC)$ -->
+    <g style="fill: #333333" transform="translate(53.951757 222.639167)">
+     <text>
+      <tspan x="0" y="-0.96875" style="font-weight: 500; font-size: 8.3px; font-family: 'WenQuanYi Zen Hei'; fill: #333333">三</tspan>
+      <tspan x="8.296875" y="-0.96875" style="font-weight: 500; font-size: 8.3px; font-family: 'WenQuanYi Zen Hei'; fill: #333333">角</tspan>
+      <tspan x="16.59375" y="-0.96875" style="font-weight: 500; font-size: 8.3px; font-family: 'WenQuanYi Zen Hei'; fill: #333333">波</tspan>
+      <tspan x="24.890625" y="-0.96875" style="font-weight: 500; font-size: 8.3px; font-family: 'WenQuanYi Zen Hei'; fill: #333333">斜</tspan>
+      <tspan x="33.1875" y="-0.96875" style="font-weight: 500; font-size: 8.3px; font-family: 'WenQuanYi Zen Hei'; fill: #333333">率</tspan>
+      <tspan x="41.484375" y="-0.96875" style="font-weight: 500; font-size: 8.3px; font-family: 'WenQuanYi Zen Hei'; fill: #333333"> </tspan>
+      <tspan x="43.971817" y="-0.96875" style="font-size: 8.3px; font-family: 'DejaVu Sans'; fill: #333333">±</tspan>
+      <tspan x="65.688429" y="-0.96875" style="font-size: 8.3px; font-family: 'DejaVu Sans'; fill: #333333">/</tspan>
+      <tspan x="68.483763" y="-0.96875" style="font-size: 8.3px; font-family: 'DejaVu Sans'; fill: #333333">(</tspan>
+      <tspan x="83.278792" y="-0.96875" style="font-size: 8.3px; font-family: 'DejaVu Sans'; fill: #333333">)</tspan>
+      <tspan x="50.923691" y="-0.96875" style="font-style: oblique; font-size: 8.3px; font-family: 'DejaVu Sans'; fill: #333333">V</tspan>
+      <tspan x="71.720686" y="-0.96875" style="font-style: oblique; font-size: 8.3px; font-family: 'DejaVu Sans'; fill: #333333">R</tspan>
+      <tspan x="77.485564" y="-0.96875" style="font-style: oblique; font-size: 8.3px; font-family: 'DejaVu Sans'; fill: #333333">C</tspan>
+      <tspan x="56.599442" y="0.276246" style="font-style: oblique; font-size: 5.81px; font-family: 'DejaVu Sans'; fill: #333333">s</tspan>
+      <tspan x="59.625294" y="0.276246" style="font-style: oblique; font-size: 5.81px; font-family: 'DejaVu Sans'; fill: #333333">a</tspan>
+      <tspan x="63.184286" y="0.276246" style="font-style: oblique; font-size: 5.81px; font-family: 'DejaVu Sans'; fill: #333333">t</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="115.99381" y="15.4125" transform="rotate(-0 115.99381 15.4125)">(a) 滞回比较器 + 积分器闭环</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 68.473225 69.871167 
+Q 80.917452 69.871167 92.131842 69.871167 
+" clip-path="url(#p9ae43a3871)" style="fill: none; stroke: #333333; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 87.731842 67.671167 
+L 92.131842 69.871167 
+L 87.731842 72.071167 
+z
+" clip-path="url(#p9ae43a3871)" style="fill: #333333; stroke: #333333; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 151.754289 69.871167 
+Q 165.698173 69.871167 178.41222 69.871167 
+" clip-path="url(#p9ae43a3871)" style="fill: none; stroke: #333333; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 174.01222 67.671167 
+L 178.41222 69.871167 
+L 174.01222 72.071167 
+z
+" clip-path="url(#p9ae43a3871)" style="fill: #333333; stroke: #333333; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 164.76345 71.869833 
+Q 164.76345 119.561128 164.76345 166.022585 
+" clip-path="url(#p9ae43a3871)" style="fill: none; stroke: #333333; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 166.96345 161.622585 
+L 164.76345 166.022585 
+L 162.56345 161.622585 
+z
+" clip-path="url(#p9ae43a3871)" style="fill: #333333; stroke: #333333; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 162.761037 169.2525 
+Q 101.549825 169.2525 41.56845 169.2525 
+" clip-path="url(#p9ae43a3871)" style="fill: none; stroke: #333333; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 45.96845 171.4525 
+L 41.56845 169.2525 
+L 45.96845 167.0525 
+z
+" clip-path="url(#p9ae43a3871)" style="fill: #333333; stroke: #333333; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 38.337539 167.254059 
+Q 38.337539 134.346204 38.337539 102.668186 
+" clip-path="url(#p9ae43a3871)" style="fill: none; stroke: #333333; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 36.137539 107.068186 
+L 38.337539 102.668186 
+L 40.537539 107.068186 
+z
+" clip-path="url(#p9ae43a3871)" style="fill: #333333; stroke: #333333; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_9">
+    <path d="M 273.485803 102.309901 
+L 542.88 102.309901 
+L 542.88 21.4125 
+L 273.485803 21.4125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 273.485803 102.309901 
+L 273.485803 21.4125 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="mc7c4962449" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc7c4962449" x="273.485803" y="102.309901" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 307.160077 102.309901 
+L 307.160077 21.4125 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mc7c4962449" x="307.160077" y="102.309901" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 340.834352 102.309901 
+L 340.834352 21.4125 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mc7c4962449" x="340.834352" y="102.309901" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 374.508627 102.309901 
+L 374.508627 21.4125 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mc7c4962449" x="374.508627" y="102.309901" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 408.182901 102.309901 
+L 408.182901 21.4125 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mc7c4962449" x="408.182901" y="102.309901" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 441.857176 102.309901 
+L 441.857176 21.4125 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mc7c4962449" x="441.857176" y="102.309901" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 475.531451 102.309901 
+L 475.531451 21.4125 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mc7c4962449" x="475.531451" y="102.309901" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <path d="M 509.205725 102.309901 
+L 509.205725 21.4125 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mc7c4962449" x="509.205725" y="102.309901" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_17">
+      <path d="M 542.88 102.309901 
+L 542.88 21.4125 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mc7c4962449" x="542.88" y="102.309901" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_19">
+      <path d="M 273.485803 90.753129 
+L 542.88 90.753129 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_20">
+      <defs>
+       <path id="mb6e6e8ade8" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb6e6e8ade8" x="273.485803" y="90.753129" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <!-- $-V_{sat}$ -->
+      <g transform="translate(237.665803 95.152055)">
+       <text>
+        <tspan x="0" y="-0.984375" style="font-size: 11px; font-family: 'DejaVu Sans'">−</tspan>
+        <tspan x="9.216797" y="-0.984375" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'">V</tspan>
+        <tspan x="16.741699" y="0.66562" style="font-style: oblique; font-size: 7.7px; font-family: 'DejaVu Sans'">s</tspan>
+        <tspan x="20.753369" y="0.66562" style="font-style: oblique; font-size: 7.7px; font-family: 'DejaVu Sans'">a</tspan>
+        <tspan x="25.471875" y="0.66562" style="font-style: oblique; font-size: 7.7px; font-family: 'DejaVu Sans'">t</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_21">
+      <path d="M 273.485803 32.969272 
+L 542.88 32.969272 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#mb6e6e8ade8" x="273.485803" y="32.969272" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <!-- $+V_{sat}$ -->
+      <g transform="translate(237.665803 37.368197)">
+       <text>
+        <tspan x="0" y="-0.984375" style="font-size: 11px; font-family: 'DejaVu Sans'">+</tspan>
+        <tspan x="9.216797" y="-0.984375" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'">V</tspan>
+        <tspan x="16.741699" y="0.66562" style="font-style: oblique; font-size: 7.7px; font-family: 'DejaVu Sans'">s</tspan>
+        <tspan x="20.753369" y="0.66562" style="font-style: oblique; font-size: 7.7px; font-family: 'DejaVu Sans'">a</tspan>
+        <tspan x="25.471875" y="0.66562" style="font-style: oblique; font-size: 7.7px; font-family: 'DejaVu Sans'">t</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_23">
+    <path d="M 273.485803 32.969272 
+L 340.581479 32.969272 
+L 340.918643 90.753129 
+L 408.014319 90.753129 
+L 408.351483 32.969272 
+L 475.44716 32.969272 
+L 475.784324 90.753129 
+L 542.542836 90.753129 
+L 542.88 32.969272 
+L 542.88 32.969272 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke: #0072b2; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 340.834352 102.309901 
+L 340.834352 21.4125 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #e69f00; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 408.182901 102.309901 
+L 408.182901 21.4125 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #e69f00; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 475.531451 102.309901 
+L 475.531451 21.4125 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #e69f00; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 542.88 102.309901 
+L 542.88 21.4125 
+" clip-path="url(#p20fdfc8747)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #e69f00; stroke-width: 0.9"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 273.485803 102.309901 
+L 273.485803 21.4125 
+" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 542.88 102.309901 
+L 542.88 21.4125 
+" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 273.485803 102.309901 
+L 542.88 102.309901 
+" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 273.485803 21.4125 
+L 542.88 21.4125 
+" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="408.182901" y="15.4125" transform="rotate(-0 408.182901 15.4125)">(b) 比较器输出：方波</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_14">
+    <path d="M 273.485803 243.1725 
+L 542.88 243.1725 
+L 542.88 150.140489 
+L 273.485803 150.140489 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_10">
+     <g id="line2d_28">
+      <path d="M 273.485803 243.1725 
+L 273.485803 150.140489 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#mc7c4962449" x="273.485803" y="243.1725" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="273.485803" y="258.970352" transform="rotate(-0 273.485803 258.970352)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_30">
+      <path d="M 307.160077 243.1725 
+L 307.160077 150.140489 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#mc7c4962449" x="307.160077" y="243.1725" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="307.160077" y="258.970352" transform="rotate(-0 307.160077 258.970352)">0.5</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_32">
+      <path d="M 340.834352 243.1725 
+L 340.834352 150.140489 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#mc7c4962449" x="340.834352" y="243.1725" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="340.834352" y="258.970352" transform="rotate(-0 340.834352 258.970352)">1.0</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_34">
+      <path d="M 374.508627 243.1725 
+L 374.508627 150.140489 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#mc7c4962449" x="374.508627" y="243.1725" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="374.508627" y="258.970352" transform="rotate(-0 374.508627 258.970352)">1.5</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_36">
+      <path d="M 408.182901 243.1725 
+L 408.182901 150.140489 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#mc7c4962449" x="408.182901" y="243.1725" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="408.182901" y="258.970352" transform="rotate(-0 408.182901 258.970352)">2.0</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_38">
+      <path d="M 441.857176 243.1725 
+L 441.857176 150.140489 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#mc7c4962449" x="441.857176" y="243.1725" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="441.857176" y="258.970352" transform="rotate(-0 441.857176 258.970352)">2.5</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_40">
+      <path d="M 475.531451 243.1725 
+L 475.531451 150.140489 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#mc7c4962449" x="475.531451" y="243.1725" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="475.531451" y="258.970352" transform="rotate(-0 475.531451 258.970352)">3.0</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_42">
+      <path d="M 509.205725 243.1725 
+L 509.205725 150.140489 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#mc7c4962449" x="509.205725" y="243.1725" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="509.205725" y="258.970352" transform="rotate(-0 509.205725 258.970352)">3.5</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_44">
+      <path d="M 542.88 243.1725 
+L 542.88 150.140489 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_45">
+      <g>
+       <use xlink:href="#mc7c4962449" x="542.88" y="243.1725" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="542.88" y="258.970352" transform="rotate(-0 542.88 258.970352)">4.0</text>
+     </g>
+    </g>
+    <g id="text_20">
+     <!-- 时间（以 $RC$ 为单位） -->
+     <g transform="translate(348.182901 275.1325)">
+      <text>
+       <tspan x="0" y="-0.109375" style="font-weight: 500; font-size: 12px; font-family: 'WenQuanYi Zen Hei'">时</tspan>
+       <tspan x="12" y="-0.109375" style="font-weight: 500; font-size: 12px; font-family: 'WenQuanYi Zen Hei'">间</tspan>
+       <tspan x="24" y="-0.109375" style="font-weight: 500; font-size: 12px; font-family: 'WenQuanYi Zen Hei'">（</tspan>
+       <tspan x="36" y="-0.109375" style="font-weight: 500; font-size: 12px; font-family: 'WenQuanYi Zen Hei'">以</tspan>
+       <tspan x="48" y="-0.109375" style="font-weight: 500; font-size: 12px; font-family: 'WenQuanYi Zen Hei'"> </tspan>
+       <tspan x="68.314453" y="-0.109375" style="font-weight: 500; font-size: 12px; font-family: 'WenQuanYi Zen Hei'"> </tspan>
+       <tspan x="71.912109" y="-0.109375" style="font-weight: 500; font-size: 12px; font-family: 'WenQuanYi Zen Hei'">为</tspan>
+       <tspan x="83.912109" y="-0.109375" style="font-weight: 500; font-size: 12px; font-family: 'WenQuanYi Zen Hei'">单</tspan>
+       <tspan x="95.912109" y="-0.109375" style="font-weight: 500; font-size: 12px; font-family: 'WenQuanYi Zen Hei'">位</tspan>
+       <tspan x="107.912109" y="-0.109375" style="font-weight: 500; font-size: 12px; font-family: 'WenQuanYi Zen Hei'">）</tspan>
+       <tspan x="51.597656" y="-0.109375" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'">R</tspan>
+       <tspan x="59.935547" y="-0.109375" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'">C</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_3">
+     <g id="line2d_46">
+      <path d="M 273.485803 225.082942 
+L 542.88 225.082942 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_47">
+      <g>
+       <use xlink:href="#mb6e6e8ade8" x="273.485803" y="225.082942" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <!-- $-V_T$ -->
+      <g transform="translate(244.705803 229.481868)">
+       <text>
+        <tspan x="0" y="-0.984375" style="font-size: 11px; font-family: 'DejaVu Sans'">−</tspan>
+        <tspan x="9.216797" y="-0.984375" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'">V</tspan>
+        <tspan x="16.741699" y="0.66562" style="font-style: oblique; font-size: 7.7px; font-family: 'DejaVu Sans'">T</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_48">
+      <path d="M 273.485803 199.240717 
+L 542.88 199.240717 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_49">
+      <g>
+       <use xlink:href="#mb6e6e8ade8" x="273.485803" y="199.240717" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 11px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: end" x="266.485803" y="203.639643" transform="rotate(-0 266.485803 203.639643)">0</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_50">
+      <path d="M 273.485803 173.398492 
+L 542.88 173.398492 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.6"/>
+     </g>
+     <g id="line2d_51">
+      <g>
+       <use xlink:href="#mb6e6e8ade8" x="273.485803" y="173.398492" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <!-- $+V_T$ -->
+      <g transform="translate(244.705803 177.797418)">
+       <text>
+        <tspan x="0" y="-0.984375" style="font-size: 11px; font-family: 'DejaVu Sans'">+</tspan>
+        <tspan x="9.216797" y="-0.984375" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'">V</tspan>
+        <tspan x="16.741699" y="0.66562" style="font-style: oblique; font-size: 7.7px; font-family: 'DejaVu Sans'">T</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="text_24">
+     <!-- $v_C$ -->
+     <g transform="translate(238.303459 203.316495) rotate(-90)">
+      <text>
+       <tspan x="0" y="-0.4375" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'">v</tspan>
+       <tspan x="7.101562" y="1.362494" style="font-style: oblique; font-size: 8.4px; font-family: 'DejaVu Sans'">C</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_52">
+    <path d="M 273.485803 225.082942 
+L 340.918643 173.463178 
+L 408.014319 224.953569 
+L 408.351483 224.953569 
+L 475.44716 173.463178 
+L 475.784324 173.592551 
+L 542.88 225.082942 
+L 542.88 225.082942 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke: #d55e00; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_53">
+    <path d="M 273.485803 173.398492 
+L 542.88 173.398492 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 1,1.65; stroke-dashoffset: 0; stroke: #999999"/>
+   </g>
+   <g id="line2d_54">
+    <path d="M 273.485803 225.082942 
+L 542.88 225.082942 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 1,1.65; stroke-dashoffset: 0; stroke: #999999"/>
+   </g>
+   <g id="line2d_55">
+    <path d="M 340.834352 243.1725 
+L 340.834352 150.140489 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #e69f00; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_56">
+    <path d="M 408.182901 243.1725 
+L 408.182901 150.140489 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #e69f00; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_57">
+    <path d="M 475.531451 243.1725 
+L 475.531451 150.140489 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #e69f00; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_58">
+    <path d="M 542.88 243.1725 
+L 542.88 150.140489 
+" clip-path="url(#p78ad03166b)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #e69f00; stroke-width: 0.9"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 273.485803 243.1725 
+L 273.485803 150.140489 
+" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 542.88 243.1725 
+L 542.88 150.140489 
+" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 273.485803 243.1725 
+L 542.88 243.1725 
+" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 273.485803 150.140489 
+L 542.88 150.140489 
+" style="fill: none; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 368.738171 166.226377 
+Q 355.755334 169.563354 343.74705 172.649842 
+" style="fill: none; stroke: #e69f00; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 347.46321 173.449934 
+L 343.74705 172.649842 
+L 346.61682 170.156968 
+" style="fill: none; stroke: #e69f00; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_25">
+    <!-- 翻转点：$v_C$ 到达 $\pm V_T$ -->
+    <g style="fill: #e69f00" transform="translate(354.304062 162.027913)">
+     <text>
+      <tspan x="0" y="-0.96875" style="font-weight: 500; font-size: 8.5px; font-family: 'WenQuanYi Zen Hei'; fill: #e69f00">翻</tspan>
+      <tspan x="8.5" y="-0.96875" style="font-weight: 500; font-size: 8.5px; font-family: 'WenQuanYi Zen Hei'; fill: #e69f00">转</tspan>
+      <tspan x="17" y="-0.96875" style="font-weight: 500; font-size: 8.5px; font-family: 'WenQuanYi Zen Hei'; fill: #e69f00">点</tspan>
+      <tspan x="25.5" y="-0.96875" style="font-weight: 500; font-size: 8.5px; font-family: 'WenQuanYi Zen Hei'; fill: #e69f00">：</tspan>
+      <tspan x="43.417236" y="-0.96875" style="font-weight: 500; font-size: 8.5px; font-family: 'WenQuanYi Zen Hei'; fill: #e69f00"> </tspan>
+      <tspan x="45.965576" y="-0.96875" style="font-weight: 500; font-size: 8.5px; font-family: 'WenQuanYi Zen Hei'; fill: #e69f00">到</tspan>
+      <tspan x="54.465576" y="-0.96875" style="font-weight: 500; font-size: 8.5px; font-family: 'WenQuanYi Zen Hei'; fill: #e69f00">达</tspan>
+      <tspan x="62.965576" y="-0.96875" style="font-weight: 500; font-size: 8.5px; font-family: 'WenQuanYi Zen Hei'; fill: #e69f00"> </tspan>
+      <tspan x="34" y="-0.96875" style="font-style: oblique; font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #e69f00">v</tspan>
+      <tspan x="72.635986" y="-0.96875" style="font-style: oblique; font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #e69f00">V</tspan>
+      <tspan x="39.030273" y="0.306246" style="font-style: oblique; font-size: 5.95px; font-family: 'DejaVu Sans'; fill: #e69f00">C</tspan>
+      <tspan x="78.450684" y="0.306246" style="font-style: oblique; font-size: 5.95px; font-family: 'DejaVu Sans'; fill: #e69f00">T</tspan>
+      <tspan x="65.513916" y="-0.96875" style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #e69f00">±</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9.5px; font-family: 'WenQuanYi Zen Hei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="408.182901" y="144.140489" transform="rotate(-0 408.182901 144.140489)">(c) 积分器输出：三角波</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9ae43a3871">
+   <rect x="7.2" y="21.4125" width="217.587621" height="221.76"/>
+  </clipPath>
+  <clipPath id="p20fdfc8747">
+   <rect x="273.485803" y="21.4125" width="269.394197" height="80.897401"/>
+  </clipPath>
+  <clipPath id="p78ad03166b">
+   <rect x="273.485803" y="150.140489" width="269.394197" height="93.032011"/>
+  </clipPath>
+ </defs>
+</svg>
